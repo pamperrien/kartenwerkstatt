@@ -1,0 +1,3474 @@
+{
+ "hinweis": "Kartentexte für karten_pdf.py. Je Kategorie: farbe = RGB als Hex-Wert, cmyk = Prozentwerte für Cyan, Magenta, Gelb, Schwarz. Icons: buch, ebenen, zahnrad, lupe, warnung, balken, dokument, personen, gluehbirne, schild, schloss, ablauf, checkliste. Das Feld quelle wird nicht gedruckt. Nicht gedruckt werden auch: nr_v01, kuerzel_v01, technik.",
+ "titel": "Kartendeck Automatisierungspotenziale",
+ "kategorien": [
+  {
+   "kuerzel": "A",
+   "frage": "Was bedeutet Automatisierung?",
+   "untertitel": "Zehn Begriffe, damit alle vom Gleichen sprechen.",
+   "nutzung": "Lest die Karten einmal gemeinsam durch. Fällt im Gespräch ein Begriff, legt die Karte auf den Tisch.",
+   "farbname": "Anthrazit",
+   "farbe": "#5B5759",
+   "cmyk": [
+    0,
+    0,
+    0,
+    75
+   ],
+   "icon": "buch",
+   "erweiterung": false,
+   "kuerzel_v01": "A",
+   "karten": [
+    {
+     "nr": "A1",
+     "titel": "Automatisierung",
+     "vorn": "Ein Programm erledigt eine Tätigkeit, die bisher ein Mensch von Hand ausgeführt hat.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Die Eingangsbestätigung wird verschickt, ohne dass jemand sie schreibt."
+      ],
+      [
+       "Gut zu wissen",
+       "Automatisierung ersetzt selten einen ganzen Ablauf. Oft übernimmt sie nur einzelne Schritte."
+      ]
+     ],
+     "nr_v01": "A1"
+    },
+    {
+     "nr": "A2",
+     "titel": "Vorarbeit und Entscheidung",
+     "vorn": "Das Programm übernimmt die Vorarbeit. Die rechtsverbindliche Entscheidung trifft die Sachbearbeitung.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Das Programm stellt Unterlagen zusammen und prüft die Vollständigkeit. Du entscheidest über den Antrag."
+      ],
+      [
+       "Gut zu wissen",
+       "Automatisierung stellt deine Entscheidung nicht infrage. Sie soll dir Zeit dafür verschaffen."
+      ]
+     ],
+     "nr_v01": null
+    },
+    {
+     "nr": "A3",
+     "titel": "Digitalisierung",
+     "vorn": "Informationen liegen elektronisch statt auf Papier vor.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Der Antrag kommt als Online-Formular statt als Brief."
+      ],
+      [
+       "Gut zu wissen",
+       "Digital heißt noch nicht automatisch: Ein PDF, das jemand abtippt, ist digital und trotzdem Handarbeit."
+      ]
+     ],
+     "nr_v01": "A2"
+    },
+    {
+     "nr": "A4",
+     "titel": "Teilautomatisierung",
+     "vorn": "Das Programm übernimmt einzelne Schritte; ein Mensch erledigt die übrigen und prüft oder bestätigt das Ergebnis.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Das Programm bereitet die Zahlung vor, eine Person gibt sie frei."
+      ],
+      [
+       "Gut zu wissen",
+       "Die Kontrolle durch einen Menschen gehört dorthin, wo Fehler teuer wären."
+      ]
+     ],
+     "nr_v01": "A3"
+    },
+    {
+     "nr": "A5",
+     "titel": "Vollautomatisierung",
+     "vorn": "Der ganze Ablauf läuft ohne menschlichen Eingriff, auch Dunkelverarbeitung genannt.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Ein eindeutiger Standardfall wird abgeschlossen, ohne dass ihn jemand ansieht."
+      ],
+      [
+       "Gut zu wissen",
+       "Bei Bescheiden nur zulässig, wenn eine Rechtsvorschrift es erlaubt und weder Ermessen noch Beurteilungsspielraum besteht."
+      ]
+     ],
+     "nr_v01": "A4"
+    },
+    {
+     "nr": "A6",
+     "titel": "Fachverfahren",
+     "vorn": "Ein Programm, das für eine bestimmte Verwaltungsaufgabe gebaut ist.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Das Abrechnungssystem für Bezüge oder die E-Akte."
+      ],
+      [
+       "Gut zu wissen",
+       "Textverarbeitung und Tabellenkalkulation sind keine Fachverfahren, weil sie für jede Aufgabe gedacht sind."
+      ]
+     ],
+     "nr_v01": "A5"
+    },
+    {
+     "nr": "A7",
+     "titel": "Software-Roboter (RPA)",
+     "vorn": "Ein Programm bedient andere Programme über deren Bildschirmmasken, wie ein Mensch mit Maus und Tastatur.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Der Roboter überträgt Angaben aus einer Liste in das Fachverfahren."
+      ],
+      [
+       "Gut zu wissen",
+       "Es steht kein Gerät im Büro. Ändern sich die Masken der Programme, muss der Roboter angepasst werden."
+      ]
+     ],
+     "nr_v01": "A6"
+    },
+    {
+     "nr": "A8",
+     "titel": "Workflow",
+     "vorn": "Ein System leitet einen Vorgang in fester Reihenfolge von Person zu Person.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Ein Antrag geht nach der Prüfung von selbst zur Freigabe."
+      ],
+      [
+       "Gut zu wissen",
+       "Der Workflow steuert nur, wer wann dran ist. Die Arbeit im Schritt macht weiter ein Mensch oder ein Programm."
+      ]
+     ],
+     "nr_v01": "A7"
+    },
+    {
+     "nr": "A9",
+     "titel": "Schnittstelle",
+     "vorn": "Zwei Programme tauschen Daten direkt aus, ohne dass jemand sie überträgt.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Die Zeiterfassung meldet Daten direkt an die Abrechnung."
+      ],
+      [
+       "Gut zu wissen",
+       "Meist zuverlässiger als ein Software-Roboter. Der Hersteller muss sie aber bereitstellen."
+      ]
+     ],
+     "nr_v01": "A8"
+    },
+    {
+     "nr": "A10",
+     "titel": "Künstliche Intelligenz",
+     "vorn": "Ein Programm erkennt Muster und schätzt Ergebnisse, statt festen Regeln zu folgen.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Das Programm erkennt, ob ein Schreiben ein Antrag oder eine Beschwerde ist."
+      ],
+      [
+       "Gut zu wissen",
+       "Sie kann sich irren. Behandelt ihr Ergebnis als Vorschlag, den ein Mensch prüft."
+      ]
+     ],
+     "nr_v01": "A9"
+    }
+   ]
+  },
+  {
+   "kuerzel": "B",
+   "frage": "Was bringt es und was kostet es?",
+   "untertitel": "Sieben Arten von Nutzen und drei Karten zum Aufwand.",
+   "nutzung": "Wählt die zwei oder drei wichtigsten Nutzenkarten und schätzt sie grob. Stellt ihnen dann den Aufwand gegenüber.",
+   "farbname": "Gelb",
+   "farbe": "#FAAE00",
+   "cmyk": [
+    0,
+    28,
+    100,
+    0
+   ],
+   "icon": "balken",
+   "erweiterung": false,
+   "kuerzel_v01": "F",
+   "karten": [
+    {
+     "nr": "B1",
+     "titel": "Zeit gewinnen",
+     "vorn": "Arbeitszeit wird frei für Aufgaben, die Urteil und Erfahrung brauchen. Das gilt auch für Abläufe, die heute gut laufen.",
+     "hinten": [
+      [
+       "So schätzt ihr es",
+       "Fälle im Monat mal Minuten je Fall mal 12, geteilt durch 60. Das ergibt Stunden im Jahr."
+      ],
+      [
+       "Rechenbeispiel",
+       "400 Fälle mal 6 Minuten im Monat sind 480 Stunden im Jahr."
+      ]
+     ],
+     "gruppe": "Nutzen",
+     "nr_v01": "F1"
+    },
+    {
+     "nr": "B2",
+     "titel": "Weniger Fehler",
+     "vorn": "Übertragungs- und Tippfehler entfallen.",
+     "hinten": [
+      [
+       "So schätzt ihr es",
+       "Korrekturen im Monat mal Minuten je Korrektur."
+      ],
+      [
+       "Rechenbeispiel",
+       "20 Korrekturen mal 15 Minuten sind 5 Stunden im Monat."
+      ]
+     ],
+     "gruppe": "Nutzen",
+     "nr_v01": "F2"
+    },
+    {
+     "nr": "B3",
+     "titel": "Kürzere Durchlaufzeit",
+     "vorn": "Betroffene erhalten ihr Ergebnis früher.",
+     "hinten": [
+      [
+       "So schätzt ihr es",
+       "Zählt die Tage vom Eingang bis zum Ergebnis, heute und künftig."
+      ],
+      [
+       "Rechenbeispiel",
+       "Die Bestätigung kommt am selben Tag statt nach einer Woche."
+      ]
+     ],
+     "gruppe": "Nutzen",
+     "nr_v01": "F3"
+    },
+    {
+     "nr": "B4",
+     "titel": "Entlastung von Routine",
+     "vorn": "Eintönige Arbeit fällt weg.",
+     "hinten": [
+      [
+       "So schätzt ihr es",
+       "Welchen Teil der Arbeitszeit verbringt das Team mit diesem Schritt?"
+      ],
+      [
+       "Rechenbeispiel",
+       "Zwei Tage im Monat nur für das Übertragen von Listen."
+      ]
+     ],
+     "gruppe": "Nutzen",
+     "nr_v01": "F4"
+    },
+    {
+     "nr": "B5",
+     "titel": "Spitzen abfangen",
+     "vorn": "Stichtage führen nicht mehr zu Rückständen.",
+     "hinten": [
+      [
+       "So schätzt ihr es",
+       "Wie viele Fälle bleiben nach einem Stichtag liegen, und wie lange dauert der Abbau?"
+      ],
+      [
+       "Rechenbeispiel",
+       "300 offene Fälle nach dem Jahreswechsel, sechs Wochen Abbau."
+      ]
+     ],
+     "gruppe": "Nutzen",
+     "nr_v01": "F5"
+    },
+    {
+     "nr": "B6",
+     "titel": "Einheitlichkeit und Regeltreue",
+     "vorn": "Gleiche Fälle werden gleich und stets nach der geltenden Regel behandelt.",
+     "hinten": [
+      [
+       "So schätzt ihr es",
+       "Wie oft unterscheiden sich Ergebnisse, je nachdem, wer den Fall bearbeitet?"
+      ],
+      [
+       "Rechenbeispiel",
+       "Alle Nachforderungen haben denselben Wortlaut und dieselbe Frist."
+      ]
+     ],
+     "gruppe": "Nutzen",
+     "nr_v01": "F6"
+    },
+    {
+     "nr": "B7",
+     "titel": "Bessere Datenqualität",
+     "vorn": "Angaben sind vollständig, aktuell und in allen Programmen gleich.",
+     "hinten": [
+      [
+       "So schätzt ihr es",
+       "Wie oft weichen Angaben zwischen den Programmen ab?"
+      ],
+      [
+       "Rechenbeispiel",
+       "Eine neue Adresse steht nach der Änderung überall gleich."
+      ]
+     ],
+     "gruppe": "Nutzen",
+     "nr_v01": "F7"
+    },
+    {
+     "nr": "B8",
+     "titel": "Einmaliger Aufwand",
+     "vorn": "Bis eine Automatisierung läuft, kostet sie Zeit und Geld.",
+     "hinten": [
+      [
+       "So schätzt ihr es",
+       "Stunden für Beschreiben, Bauen und Testen, im Fachbereich und in der IT. Dazu Kosten für Lizenzen."
+      ],
+      [
+       "Rechenbeispiel",
+       "40 Stunden im Fachbereich und 80 Stunden in der IT sind 120 Stunden."
+      ]
+     ],
+     "gruppe": "Aufwand",
+     "nr_v01": null
+    },
+    {
+     "nr": "B9",
+     "titel": "Laufender Aufwand",
+     "vorn": "Auch nach dem Start braucht eine Automatisierung Betreuung.",
+     "hinten": [
+      [
+       "So schätzt ihr es",
+       "Wie oft ändern sich Programme, Formulare oder Vorschriften? Jede Änderung kostet Anpassung und Test."
+      ],
+      [
+       "Rechenbeispiel",
+       "Vier Änderungen im Jahr mal 10 Stunden sind 40 Stunden im Jahr."
+      ]
+     ],
+     "gruppe": "Aufwand",
+     "nr_v01": null
+    },
+    {
+     "nr": "B10",
+     "titel": "Kosten und Nutzen abwägen",
+     "vorn": "Ein Vorhaben lohnt sich, wenn der Nutzen den Aufwand übersteigt.",
+     "hinten": [
+      [
+       "So schätzt ihr es",
+       "Gewonnene Stunden im Jahr minus einmaliger und laufender Aufwand. Nennt auch Nutzen ohne Zahl."
+      ],
+      [
+       "Rechenbeispiel",
+       "480 Stunden Gewinn minus 120 einmalig minus 40 laufend: 320 Stunden im ersten Jahr."
+      ]
+     ],
+     "gruppe": "Aufwand",
+     "nr_v01": null
+    }
+   ]
+  },
+  {
+   "kuerzel": "C",
+   "frage": "Woran erkenne ich geeignete Prozesse?",
+   "untertitel": "Neunzehn Merkmale: Voraussetzungen, Nutzen und was die Umsetzung erleichtert.",
+   "nutzung": "Prüft zuerst die sechs Voraussetzungen C1 bis C6. Legt dann jede weitere Karte dazu, die zutrifft. Passt euer Beispiel nicht, ist auch das ein Ergebnis.",
+   "farbname": "Grün",
+   "farbe": "#269F00",
+   "cmyk": [
+    85,
+    10,
+    100,
+    0
+   ],
+   "icon": "lupe",
+   "erweiterung": false,
+   "kuerzel_v01": "D",
+   "karten": [
+    {
+     "nr": "C1",
+     "titel": "Regelbasiertheit",
+     "vorn": "Jeder Schritt und jede Entscheidung folgt festen Wenn-dann-Regeln.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Kann ich jede Entscheidung als Wenn-dann-Satz aufschreiben?"
+      ],
+      [
+       "Dafür spricht",
+       "Eine neue Person könnte den Schritt nach Checkliste erledigen."
+      ],
+      [
+       "Dagegen spricht",
+       "„Das kommt darauf an“ ist eine häufige Antwort."
+      ]
+     ],
+     "gruppe": "Voraussetzungen",
+     "quelle": "Plattfaut et al. 2020; Wellmann et al. 2020; Leshob et al. 2020",
+     "nr_v01": "D1"
+    },
+    {
+     "nr": "C2",
+     "titel": "Strukturierte Daten",
+     "vorn": "Die Angaben stehen in festen Feldern mit festem Format, nicht im Fließtext.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Stehen die Angaben immer an derselben Stelle und im selben Format?"
+      ],
+      [
+       "Dafür spricht",
+       "Sie stehen in Formularfeldern, Tabellenspalten oder Datensätzen."
+      ],
+      [
+       "Dagegen spricht",
+       "Sie stehen in Briefen, freien E-Mails oder auf Fotos. Oft hilft dann ein Formular."
+      ]
+     ],
+     "gruppe": "Voraussetzungen",
+     "quelle": "Plattfaut et al. 2020; Wellmann et al. 2020; Leopold et al. 2018",
+     "nr_v01": "D2"
+    },
+    {
+     "nr": "C3",
+     "titel": "Digitale Eingangsdaten",
+     "vorn": "Die Angaben liegen elektronisch vor, nicht auf Papier.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Kommt der Eingang als Datei, Formular oder Datensatz?"
+      ],
+      [
+       "Dafür spricht",
+       "Niemand muss etwas einscannen oder abtippen."
+      ],
+      [
+       "Dagegen spricht",
+       "Der Eingang kommt auf Papier. Ein Scan ist digital, aber noch nicht strukturiert."
+      ]
+     ],
+     "gruppe": "Voraussetzungen",
+     "quelle": "Plattfaut et al. 2020; Rittmeier et al. 2018",
+     "nr_v01": "D3"
+    },
+    {
+     "nr": "C4",
+     "titel": "Standardisierung",
+     "vorn": "Der Ablauf ist für alle Fälle und alle Bearbeitenden gleich.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Arbeiten alle im Team in derselben Reihenfolge?"
+      ],
+      [
+       "Dafür spricht",
+       "Der Ablauf passt auf eine Seite, und alle erkennen ihn wieder."
+      ],
+      [
+       "Dagegen spricht",
+       "Jede Person hat ihren eigenen Weg."
+      ]
+     ],
+     "gruppe": "Voraussetzungen",
+     "quelle": "Farinha et al. 2023; Santos et al. 2019",
+     "nr_v01": "D4"
+    },
+    {
+     "nr": "C5",
+     "titel": "Prozessstabilität",
+     "vorn": "Ablauf und Vorschriften ändern sich absehbar nicht.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Steht in den nächsten zwölf Monaten eine Änderung von Recht oder Ablauf an?"
+      ],
+      [
+       "Dafür spricht",
+       "Der Ablauf ist seit Längerem gleich."
+      ],
+      [
+       "Dagegen spricht",
+       "Es ändert sich so oft etwas, dass die Anpassung mehr kostet, als die Automatisierung bringt."
+      ]
+     ],
+     "gruppe": "Voraussetzungen",
+     "quelle": "Plattfaut et al. 2020; Flechsig et al. 2019",
+     "nr_v01": "D5"
+    },
+    {
+     "nr": "C6",
+     "titel": "Systemstabilität",
+     "vorn": "Die beteiligten Programme und ihre Masken bleiben gleich.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Ist ein großes Update, eine Ablösung oder eine Umstellung geplant?"
+      ],
+      [
+       "Dafür spricht",
+       "Die Masken sehen seit Längerem gleich aus."
+      ],
+      [
+       "Dagegen spricht",
+       "Das Fachverfahren wird bald abgelöst."
+      ]
+     ],
+     "gruppe": "Voraussetzungen",
+     "quelle": "Plattfaut et al. 2020; Herrmann et al. 2022",
+     "nr_v01": "D6"
+    },
+    {
+     "nr": "C7",
+     "titel": "Hohes Volumen",
+     "vorn": "Es fallen viele gleichartige Fälle an.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Wie viele Fälle sind es im Monat?"
+      ],
+      [
+       "Dafür spricht",
+       "Der Schritt gehört zu denen, die im Team am häufigsten vorkommen."
+      ],
+      [
+       "Dagegen spricht",
+       "Es sind nur einzelne Fälle im Jahr."
+      ]
+     ],
+     "gruppe": "Lohnt sich",
+     "quelle": "Plattfaut et al. 2020; Choi et al. 2021",
+     "nr_v01": "D7"
+    },
+    {
+     "nr": "C8",
+     "titel": "Häufige Wiederholung",
+     "vorn": "Die Tätigkeit kehrt regelmäßig wieder: täglich, wöchentlich, zu jedem Stichtag.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Wie oft im Jahr mache ich das?"
+      ],
+      [
+       "Dafür spricht",
+       "Der Schritt steht jede Woche oder jeden Monat an."
+      ],
+      [
+       "Dagegen spricht",
+       "Der Schritt kommt nur einmal im Jahr vor, bei wenigen Fällen."
+      ]
+     ],
+     "gruppe": "Lohnt sich",
+     "quelle": "Choi et al. 2021; Axmann & Harmoko 2022",
+     "nr_v01": "D8"
+    },
+    {
+     "nr": "C9",
+     "titel": "Hoher manueller Aufwand",
+     "vorn": "Der Schritt bindet viel Arbeitszeit für Tippen, Klicken und Übertragen.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Wie viele Minuten dauert ein Fall, und wie viele Fälle sind es?"
+      ],
+      [
+       "Dafür spricht",
+       "Du verbringst jede Woche spürbar Zeit damit."
+      ],
+      [
+       "Dagegen spricht",
+       "Der Schritt ist mit wenigen Klicks erledigt."
+      ]
+     ],
+     "gruppe": "Lohnt sich",
+     "quelle": "Axmann & Harmoko 2022; Choi et al. 2021",
+     "nr_v01": "D9"
+    },
+    {
+     "nr": "C10",
+     "titel": "Fehleranfälligkeit",
+     "vorn": "Bei der Handarbeit passieren Fehler, die Nacharbeit auslösen.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Wie oft muss ich etwas korrigieren?"
+      ],
+      [
+       "Dafür spricht",
+       "Tippfehler und vergessene Felder lösen regelmäßig Nacharbeit aus."
+      ],
+      [
+       "Dagegen spricht",
+       "Fehler entstehen durch schwierige Einzelfälle, nicht durch das Übertragen."
+      ]
+     ],
+     "gruppe": "Lohnt sich",
+     "quelle": "Eggert & Moulen 2020; Alimoradi et al. 2023",
+     "nr_v01": "D10"
+    },
+    {
+     "nr": "C11",
+     "titel": "Systembrüche",
+     "vorn": "Für einen Fall wird zwischen Programmen gewechselt, die nicht verbunden sind.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "In wie vielen Programmen arbeite ich je Fall?"
+      ],
+      [
+       "Dafür spricht",
+       "Du überträgst dieselbe Angabe von einem Programm ins nächste."
+      ],
+      [
+       "Dagegen spricht",
+       "Alles geschieht in einem Programm. Dann zuerst prüfen, was dieses Programm selbst kann."
+      ]
+     ],
+     "gruppe": "Lohnt sich",
+     "quelle": "Enríquez et al. 2020; Eggert & Moulen 2020",
+     "nr_v01": "D11"
+    },
+    {
+     "nr": "C12",
+     "titel": "Lastspitzen",
+     "vorn": "Zu bestimmten Zeiten staut sich die Arbeit.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Gibt es Stichtage, an denen Rückstände entstehen?"
+      ],
+      [
+       "Dafür spricht",
+       "Monatsende, Jahreswechsel oder Abrechnungslauf bringen das Team an die Grenze."
+      ],
+      [
+       "Dagegen spricht",
+       "Die Spitze entsteht durch Sonderfälle, die ein Mensch klären muss."
+      ]
+     ],
+     "gruppe": "Lohnt sich",
+     "quelle": "Eggert & Moulen 2020",
+     "nr_v01": "D12"
+    },
+    {
+     "nr": "C13",
+     "titel": "Zeitkritikalität",
+     "vorn": "Verzögerungen haben Folgen für Betroffene oder Fristen.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Was passiert, wenn der Fall eine Woche liegt?"
+      ],
+      [
+       "Dafür spricht",
+       "Zahlungen, Fristen oder gesetzliche Termine hängen daran."
+      ],
+      [
+       "Dagegen spricht",
+       "Niemand bemerkt, wenn der Fall liegen bleibt."
+      ]
+     ],
+     "gruppe": "Lohnt sich",
+     "quelle": "Plattfaut et al. 2020",
+     "nr_v01": "D13"
+    },
+    {
+     "nr": "C14",
+     "titel": "Geringe Komplexität",
+     "vorn": "Der Ablauf hat wenige Schritte, Verzweigungen und Beteiligte.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Wie viele Entscheidungspunkte und Übergaben gibt es?"
+      ],
+      [
+       "Dafür spricht",
+       "Du kannst den Ablauf in wenigen Minuten erklären."
+      ],
+      [
+       "Dagegen spricht",
+       "Beim Erklären fällt dir ständig ein weiteres „außer wenn“ ein."
+      ]
+     ],
+     "gruppe": "Macht es leichter",
+     "quelle": "Farinha et al. 2023; Costa et al. 2022",
+     "nr_v01": "D14"
+    },
+    {
+     "nr": "C15",
+     "titel": "Niedrige Ausnahmequote",
+     "vorn": "Die meisten Fälle passen in das Standardmuster.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Wie viele von zehn Fällen laufen ohne Besonderheit?"
+      ],
+      [
+       "Dafür spricht",
+       "Fast alle Fälle laufen gleich."
+      ],
+      [
+       "Dagegen spricht",
+       "Sonderfälle sind der Alltag. Dann mit Karte F3 weitermachen."
+      ]
+     ],
+     "gruppe": "Macht es leichter",
+     "quelle": "Grande et al. 2022",
+     "nr_v01": "D15"
+    },
+    {
+     "nr": "C16",
+     "titel": "Kein Entscheidungsspielraum",
+     "vorn": "Das Ergebnis folgt zwingend aus den Angaben.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Würden zwei Personen immer gleich entscheiden?"
+      ],
+      [
+       "Dafür spricht",
+       "Ja, denn die Angaben lassen nur ein Ergebnis zu."
+      ],
+      [
+       "Dagegen spricht",
+       "Nein, es braucht eine Abwägung. Dann mit Karte F1 weitermachen."
+      ]
+     ],
+     "gruppe": "Macht es leichter",
+     "quelle": "Wewerka & Reichert 2021; Rittmeier et al. 2018",
+     "nr_v01": "D16"
+    },
+    {
+     "nr": "C17",
+     "titel": "Prozessreife",
+     "vorn": "Der Ablauf ist eingespielt, beschrieben und wird seit Längerem so gelebt.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Gibt es eine Arbeitsanweisung, und stimmt sie mit der Praxis überein?"
+      ],
+      [
+       "Dafür spricht",
+       "Der Ablauf ist beschrieben, und alle halten sich daran."
+      ],
+      [
+       "Dagegen spricht",
+       "Der Ablauf ist neu oder umstritten. Dann erst festigen."
+      ]
+     ],
+     "gruppe": "Macht es leichter",
+     "quelle": "Farinha et al. 2023; Lindgren et al. 2024",
+     "nr_v01": "D17"
+    },
+    {
+     "nr": "C18",
+     "titel": "Datenqualität",
+     "vorn": "Die Angaben sind vollständig, aktuell und widerspruchsfrei.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Wie oft fehlen Angaben oder sind falsch?"
+      ],
+      [
+       "Dafür spricht",
+       "Du musst selten nachfragen."
+      ],
+      [
+       "Dagegen spricht",
+       "Du musst oft nachfragen. Dann die Daten zuerst an der Quelle verbessern."
+      ]
+     ],
+     "gruppe": "Macht es leichter",
+     "quelle": "Eigenes Wissen; Beleg offen",
+     "nr_v01": "D18"
+    },
+    {
+     "nr": "C19",
+     "titel": "Systemzugang",
+     "vorn": "Eine Automatisierung kann und darf auf alle beteiligten Programme zugreifen.",
+     "hinten": [
+      [
+       "So prüfst du es",
+       "Gibt es für jedes Programm einen Zugang, den eine Automatisierung nutzen darf?"
+      ],
+      [
+       "Dafür spricht",
+       "Alle Programme betreut die eigene Dienststelle."
+      ],
+      [
+       "Dagegen spricht",
+       "Portale oder Programme anderer Stellen sind beteiligt. Das vorab klären."
+      ]
+     ],
+     "gruppe": "Macht es leichter",
+     "quelle": "Eigenes Wissen; Beleg offen",
+     "nr_v01": "D19"
+    }
+   ]
+  },
+  {
+   "kuerzel": "D",
+   "frage": "Was kann ich automatisieren?",
+   "untertitel": "Automatisieren lässt sich ein ganzer Prozess, ein Teil davon oder ein einzelner Handgriff.",
+   "nutzung": "Wählt die Karte, die zu eurem Vorhaben passt. Je kleiner die Einheit, desto leichter ist der Einstieg.",
+   "farbname": "Blau",
+   "farbe": "#0057BA",
+   "cmyk": [
+    100,
+    50,
+    0,
+    0
+   ],
+   "icon": "ebenen",
+   "erweiterung": false,
+   "kuerzel_v01": "B",
+   "karten": [
+    {
+     "nr": "D1",
+     "titel": "Prozesskette",
+     "vorn": "Mehrere Prozesse verschiedener Stellen, die zusammen ein Ergebnis für eine Person oder Dienststelle liefern.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Von der Einstellung einer Person bis zur ersten Gehaltszahlung."
+      ],
+      [
+       "Das heißt für euch",
+       "Großer Hebel, aber viele Beteiligte und Programme. Fangt lieber kleiner an."
+      ]
+     ],
+     "nr_v01": "B1"
+    },
+    {
+     "nr": "D2",
+     "titel": "Prozess",
+     "vorn": "Eine Folge zusammenhängender Tätigkeiten, die aus einem Auslöser ein festgelegtes Ergebnis macht.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Einen Beihilfeantrag bearbeiten: vom Eingang bis zum Bescheid."
+      ],
+      [
+       "Das heißt für euch",
+       "Als Ganzes nur automatisierbar, wenn jeder Teil geregelt ist. Meist lohnt der Blick auf einzelne Teile."
+      ]
+     ],
+     "nr_v01": "B2"
+    },
+    {
+     "nr": "D3",
+     "titel": "Teilprozess",
+     "vorn": "Ein in sich abgeschlossener Abschnitt eines Prozesses mit eigenem Zwischenergebnis.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Die Vollständigkeit eines Antrags prüfen."
+      ],
+      [
+       "Das heißt für euch",
+       "Eine gute Größe für ein Vorhaben: Anfang und Ende sind klar."
+      ]
+     ],
+     "nr_v01": "B3"
+    },
+    {
+     "nr": "D4",
+     "titel": "Arbeitsschritt",
+     "vorn": "Eine einzelne Tätigkeit, die eine Person an einem Stück erledigt.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Die Bankverbindung in das Abrechnungssystem eintragen."
+      ],
+      [
+       "Das heißt für euch",
+       "Schaut auf Klicken, Tippen und Kopieren. Viele gleiche Handgriffe hintereinander deuten auf Potenzial hin."
+      ]
+     ],
+     "nr_v01": "B4"
+    },
+    {
+     "nr": "D5",
+     "titel": "Vorgang",
+     "vorn": "Der einzelne Fall, der einen Prozess durchläuft.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Der Antrag von Frau M. vom 3. März."
+      ],
+      [
+       "Das heißt für euch",
+       "Automatisiert wird der Prozess als Muster. Getestet wird mit einzelnen Vorgängen."
+      ]
+     ],
+     "nr_v01": "B5"
+    },
+    {
+     "nr": "D6",
+     "titel": "Auslöser",
+     "vorn": "Das Ereignis, mit dem ein Prozess oder Schritt beginnt.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Ein Antrag geht ein, ein Stichtag ist erreicht oder eine Dienststelle meldet eine Änderung."
+      ],
+      [
+       "Das heißt für euch",
+       "Ein Programm braucht einen eindeutigen Start: einen Zeitpunkt, einen Eingang oder einen Knopfdruck."
+      ]
+     ],
+     "nr_v01": "B6"
+    },
+    {
+     "nr": "D7",
+     "titel": "Ergebnis",
+     "vorn": "Das, was am Ende eines Prozesses oder Schritts vorliegt.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Ein Bescheid, eine Zahlung oder ein geänderter Datensatz."
+      ],
+      [
+       "Das heißt für euch",
+       "Legt fest, was am Ende vorliegen soll. Nur dann lässt sich prüfen, ob es stimmt."
+      ]
+     ],
+     "nr_v01": "B7"
+    },
+    {
+     "nr": "D8",
+     "titel": "Entscheidungspunkt",
+     "vorn": "Die Stelle im Ablauf, an der es je nach Fall unterschiedlich weitergeht.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Liegen alle Nachweise vor? Ja: weiter. Nein: nachfordern."
+      ],
+      [
+       "Das heißt für euch",
+       "Feste Regel: Das Programm kann entscheiden. Abwägung im Einzelfall: Ein Mensch entscheidet."
+      ]
+     ],
+     "nr_v01": "B8"
+    },
+    {
+     "nr": "D9",
+     "titel": "Übergabe",
+     "vorn": "Der Punkt, an dem ein Vorgang von einer Person, Stelle oder einem Programm zur nächsten wechselt.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Die Dienststelle meldet eine Änderung an die Abrechnung."
+      ],
+      [
+       "Das heißt für euch",
+       "Hier entstehen oft Wartezeiten und Übertragungsfehler. Schaut hier zuerst hin."
+      ]
+     ],
+     "nr_v01": "B9"
+    },
+    {
+     "nr": "D10",
+     "titel": "Variante",
+     "vorn": "Eine Spielart desselben Prozesses für eine bestimmte Fallgruppe.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Reisekosten Inland und Reisekosten Ausland."
+      ],
+      [
+       "Das heißt für euch",
+       "Beginnt mit der häufigsten Variante. Seltene Varianten bearbeitet ihr zunächst weiter von Hand."
+      ]
+     ],
+     "nr_v01": "B10"
+    }
+   ]
+  },
+  {
+   "kuerzel": "E",
+   "frage": "Was wird automatisiert?",
+   "untertitel": "Zweiundzwanzig Tätigkeiten, die Programme übernehmen können.",
+   "nutzung": "Geht euren Ablauf Schritt für Schritt durch. Legt zu jedem Schritt die passende Karte.",
+   "farbname": "Violett",
+   "farbe": "#601F98",
+   "cmyk": [
+    60,
+    85,
+    0,
+    0
+   ],
+   "icon": "zahnrad",
+   "erweiterung": false,
+   "kuerzel_v01": "C",
+   "karten": [
+    {
+     "nr": "E1",
+     "titel": "Fachverfahren bedienen",
+     "vorn": "Ein Programm meldet sich im Fachverfahren an, öffnet Masken und führt dort Schritte aus.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Im Abrechnungssystem einen Personalfall aufrufen und eine Zulage eintragen."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "die Masken sich selten ändern und der Klickweg immer gleich ist."
+      ],
+      [
+       "Frage an dich",
+       "Welchen Klickweg kennst du auswendig?"
+      ]
+     ],
+     "technik": "Software-Roboter; Schnittstelle, wo vorhanden",
+     "nr_v01": "C1"
+    },
+    {
+     "nr": "E2",
+     "titel": "Daten erfassen",
+     "vorn": "Angaben aus einem Antrag oder Beleg werden neu in ein Programm eingetragen.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Angaben aus einem Formular als neuen Fall anlegen."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "die Angaben digital und in festen Feldern ankommen."
+      ],
+      [
+       "Frage an dich",
+       "Was tippst du regelmäßig ab?"
+      ]
+     ],
+     "technik": "Online-Formular, Import, Software-Roboter",
+     "nr_v01": "C2"
+    },
+    {
+     "nr": "E3",
+     "titel": "Daten kopieren",
+     "vorn": "Angaben werden unverändert von einem Programm in ein anderes übertragen.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Die Adresse aus dem Personalsystem in das Abrechnungssystem übertragen."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "Quelle und Ziel feststehen und die Felder zueinander passen."
+      ],
+      [
+       "Frage an dich",
+       "Zwischen welchen Programmen kopierst du hin und her?"
+      ]
+     ],
+     "technik": "Schnittstelle, Software-Roboter",
+     "nr_v01": "C3"
+    },
+    {
+     "nr": "E4",
+     "titel": "Daten auslesen",
+     "vorn": "Angaben werden aus einer Maske, Tabelle oder Datei entnommen.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Aus einer Excel-Liste alle Zeilen mit offenem Status heraussuchen."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "die Angaben immer an derselben Stelle stehen."
+      ],
+      [
+       "Frage an dich",
+       "Wo suchst du immer wieder dieselbe Angabe heraus?"
+      ]
+     ],
+     "technik": "Software-Roboter, Abfrage, Export",
+     "nr_v01": "C4"
+    },
+    {
+     "nr": "E5",
+     "titel": "Daten ändern",
+     "vorn": "Vorhandene Angaben werden nach einer Meldung aktualisiert.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Eine neue Bankverbindung in den Stammdaten eintragen."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "klar ist, zu welchem Datensatz die Änderung gehört."
+      ],
+      [
+       "Frage an dich",
+       "Welche Änderungen trägst du jede Woche ein?"
+      ]
+     ],
+     "technik": "Fachverfahren, Software-Roboter, Schnittstelle",
+     "nr_v01": "C5"
+    },
+    {
+     "nr": "E6",
+     "titel": "Daten umwandeln",
+     "vorn": "Angaben werden in ein anderes Format oder eine andere Ordnung gebracht.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Eine gemeldete Tabelle so umbauen, dass das Fachverfahren sie einlesen kann."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "Ausgangs- und Zielformat feststehen."
+      ],
+      [
+       "Frage an dich",
+       "Welche Tabelle baust du regelmäßig um?"
+      ]
+     ],
+     "technik": "Skript, Tabellenkalkulation, Software-Roboter",
+     "nr_v01": "C6"
+    },
+    {
+     "nr": "E7",
+     "titel": "Daten abgleichen",
+     "vorn": "Angaben aus zwei Quellen werden verglichen; Abweichungen werden gemeldet.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Die gemeldete Bankverbindung mit der gespeicherten vergleichen."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "es ein gemeinsames Merkmal gibt, etwa die Personalnummer."
+      ],
+      [
+       "Frage an dich",
+       "Wo legst du zwei Listen nebeneinander?"
+      ]
+     ],
+     "technik": "Schnittstelle, Software-Roboter, Abfrage",
+     "nr_v01": "C7"
+    },
+    {
+     "nr": "E8",
+     "titel": "Daten prüfen",
+     "vorn": "Angaben werden auf Vollständigkeit, Form und Plausibilität geprüft.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Ist die IBAN gültig aufgebaut? Fehlt eine Pflichtangabe?"
+      ],
+      [
+       "Gut geeignet, wenn",
+       "sich die Prüfung als Regel aufschreiben lässt."
+      ],
+      [
+       "Frage an dich",
+       "Worauf schaust du bei jedem Eingang zuerst?"
+      ]
+     ],
+     "technik": "Eingabeprüfung, Regelwerk",
+     "nr_v01": "C8"
+    },
+    {
+     "nr": "E9",
+     "titel": "Daten ablegen",
+     "vorn": "Dokumente und Angaben werden am richtigen Ort mit den richtigen Merkmalen gespeichert.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Einen Bescheid mit Aktenzeichen in die E-Akte legen."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "Ablageort und Benennung festen Regeln folgen."
+      ],
+      [
+       "Frage an dich",
+       "Welche Dokumente legst du immer nach demselben Muster ab?"
+      ]
+     ],
+     "technik": "E-Akte, Software-Roboter",
+     "nr_v01": "C9"
+    },
+    {
+     "nr": "E10",
+     "titel": "Dateien übertragen",
+     "vorn": "Dateien werden heruntergeladen, hochgeladen oder zwischen Ordnern verschoben.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Eine Meldedatei aus einem Portal holen und im Teamordner speichern."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "Ort, Name und Zeitpunkt feststehen."
+      ],
+      [
+       "Frage an dich",
+       "Welche Dateien lädst du regelmäßig herunter oder hoch?"
+      ]
+     ],
+     "technik": "Software-Roboter, Dateitransfer",
+     "nr_v01": "C10"
+    },
+    {
+     "nr": "E11",
+     "titel": "Archivieren und löschen",
+     "vorn": "Erledigtes wird nach Frist archiviert oder gelöscht.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Abgeschlossene Vorgänge nach Ablauf der Aufbewahrungsfrist aussondern."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "sich die Frist aus einem Datum berechnen lässt."
+      ],
+      [
+       "Frage an dich",
+       "Wer kümmert sich bei euch um abgelaufene Fristen?"
+      ]
+     ],
+     "technik": "E-Akte, Regelwerk",
+     "nr_v01": "C11"
+    },
+    {
+     "nr": "E12",
+     "titel": "Informationen zusammentragen",
+     "vorn": "Angaben zu einem Fall werden aus mehreren Programmen gesammelt und bereitgestellt.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Vor der Bearbeitung alle Daten zu einer Person auf einer Seite anzeigen."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "bekannt ist, welche Angabe wo liegt."
+      ],
+      [
+       "Frage an dich",
+       "Wie viele Programme öffnest du, bevor du loslegen kannst?"
+      ]
+     ],
+     "technik": "Software-Roboter, Schnittstelle, Suche",
+     "nr_v01": "C12"
+    },
+    {
+     "nr": "E13",
+     "titel": "Berechnen",
+     "vorn": "Werte werden nach fester Formel ermittelt.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Einen anteiligen Betrag für einen Teilmonat berechnen."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "die Formel und alle Eingangswerte feststehen."
+      ],
+      [
+       "Frage an dich",
+       "Was rechnest du mit Taschenrechner oder Excel nach?"
+      ]
+     ],
+     "technik": "Fachverfahren, Regelwerk, Tabellenkalkulation",
+     "nr_v01": "C13"
+    },
+    {
+     "nr": "E14",
+     "titel": "Nach Regel entscheiden",
+     "vorn": "Das Programm wählt nach festen Bedingungen den nächsten Schritt.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Unter einem Grenzwert geht es weiter, darüber wird der Fall zur Prüfung vorgelegt."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "jede Bedingung eindeutig ist und kein Ermessen besteht."
+      ],
+      [
+       "Frage an dich",
+       "Welche Entscheidung triffst du, ohne nachdenken zu müssen?"
+      ]
+     ],
+     "technik": "Regelwerk, Workflow",
+     "nr_v01": "C14"
+    },
+    {
+     "nr": "E15",
+     "titel": "Sortieren und zuweisen",
+     "vorn": "Eingänge werden nach festen Merkmalen geordnet und an die zuständige Stelle gegeben.",
+     "hinten": [
+      [
+       "Beispiel",
+       "E-Mails im gemeinsamen Outlook-Postfach an die zuständigen Personen verteilen."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "sich am Eingang erkennen lässt, wohin er gehört."
+      ],
+      [
+       "Frage an dich",
+       "Wer verteilt bei euch die Post, und wonach?"
+      ]
+     ],
+     "technik": "Workflow, Regelwerk, KI zur Erkennung",
+     "nr_v01": "C15"
+    },
+    {
+     "nr": "E16",
+     "titel": "Dokument erstellen",
+     "vorn": "Ein Schreiben entsteht aus einer Vorlage und den Angaben des Falls.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Fehlende Unterlagen mit einem Standardschreiben nachfordern."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "der Text aus festen Bausteinen besteht."
+      ],
+      [
+       "Frage an dich",
+       "Welches Schreiben verschickst du fast wortgleich?"
+      ]
+     ],
+     "technik": "Vorlagensystem, Seriendruck",
+     "nr_v01": "C16"
+    },
+    {
+     "nr": "E17",
+     "titel": "Dokument lesen",
+     "vorn": "Text und Angaben werden aus Scans, PDF-Dateien oder E-Mails herausgelesen.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Betrag und Datum aus einer eingereichten Rechnung entnehmen."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "die Dokumente ähnlich aufgebaut und gut lesbar sind."
+      ],
+      [
+       "Frage an dich",
+       "Aus welchen Dokumenten liest du immer dieselben Angaben heraus?"
+      ]
+     ],
+     "technik": "Texterkennung, Dokumenten-KI",
+     "nr_v01": "C17"
+    },
+    {
+     "nr": "E18",
+     "titel": "Nachricht versenden",
+     "vorn": "Bestätigungen, Erinnerungen und Mitteilungen gehen von selbst hinaus.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Nach dem Eingang eines Antrags geht eine Bestätigung hinaus."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "Anlass, Empfänger und Text feststehen."
+      ],
+      [
+       "Frage an dich",
+       "Welche Nachricht schreibst du immer wieder?"
+      ]
+     ],
+     "technik": "Workflow, Software-Roboter, Fachverfahren",
+     "nr_v01": "C18"
+    },
+    {
+     "nr": "E19",
+     "titel": "Fristen überwachen",
+     "vorn": "Das Programm merkt sich Termine und meldet sich rechtzeitig.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Vier Wochen nach einer Nachforderung erscheint die Wiedervorlage."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "sich die Frist aus einem Datum berechnen lässt."
+      ],
+      [
+       "Frage an dich",
+       "Welche Termine hältst du in einer eigenen Liste nach?"
+      ]
+     ],
+     "technik": "Fachverfahren, Workflow",
+     "nr_v01": "C19"
+    },
+    {
+     "nr": "E20",
+     "titel": "Weiterleiten und freigeben",
+     "vorn": "Ein Vorgang geht von selbst zur nächsten Person; Freigaben erfolgen digital.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Vor einer Auszahlung prüft eine zweite Person."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "feststeht, wer in welchem Fall freigibt."
+      ],
+      [
+       "Frage an dich",
+       "Auf wessen Freigabe wartest du am häufigsten?"
+      ]
+     ],
+     "technik": "Workflow, elektronische Signatur",
+     "nr_v01": "C20"
+    },
+    {
+     "nr": "E21",
+     "titel": "Zahlung oder Buchung anstoßen",
+     "vorn": "Nach der Freigabe wird die Auszahlung oder Buchung ohne erneute Eingabe ausgelöst.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Den freigegebenen Erstattungsbetrag an die Kasse übergeben."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "Betrag und Empfänger feststehen und die Freigabe vorliegt."
+      ],
+      [
+       "Frage an dich",
+       "Wo gibst du einen freigegebenen Betrag noch einmal ein?"
+      ]
+     ],
+     "technik": "Schnittstelle zum Kassenverfahren, Software-Roboter",
+     "nr_v01": "C21"
+    },
+    {
+     "nr": "E22",
+     "titel": "Auswerten und berichten",
+     "vorn": "Zahlen werden gezählt, zusammengestellt und als Bericht bereitgestellt.",
+     "hinten": [
+      [
+       "Beispiel",
+       "Monatliche Fallzahlen je Team zusammenstellen."
+      ],
+      [
+       "Gut geeignet, wenn",
+       "die Daten bereits in einem Programm vorliegen."
+      ],
+      [
+       "Frage an dich",
+       "Welche Zahlen stellst du jeden Monat neu zusammen?"
+      ]
+     ],
+     "technik": "Auswertung, Berichtswerkzeug",
+     "nr_v01": "C22"
+    }
+   ]
+  },
+  {
+   "kuerzel": "F",
+   "frage": "Worauf muss ich achten?",
+   "untertitel": "Neunzehn Punkte, die ein Vorhaben erschweren oder verändern.",
+   "nutzung": "Zieht jede Karte, die zutrifft. Sie bedeutet „klären“, nicht „aufhören“. Die Rückseite sagt, was ihr tun könnt.",
+   "farbname": "Rot",
+   "farbe": "#EE0C0F",
+   "cmyk": [
+    0,
+    95,
+    90,
+    0
+   ],
+   "icon": "warnung",
+   "erweiterung": false,
+   "kuerzel_v01": "E",
+   "karten": [
+    {
+     "nr": "F1",
+     "titel": "Entscheidungen",
+     "vorn": "Im Ablauf entscheidet jemand nach eigener Abwägung.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Besteht bei einem Bescheid Ermessen oder Beurteilungsspielraum, entscheidet ein Mensch. Feste Regeln kann ein Programm anwenden."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Markiert jede Stelle, an der abgewogen wird. Das Programm bereitet vor, die Sachbearbeitung entscheidet."
+      ]
+     ],
+     "nr_v01": "E1"
+    },
+    {
+     "nr": "F2",
+     "titel": "Wissensträger",
+     "vorn": "Wie es richtig geht, weiß vor allem eine erfahrene Person.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Was nur im Kopf steht, kann niemand automatisieren. Fällt die Person aus, fehlt das Wissen."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Bindet die Person früh ein. Schreibt ihr Vorgehen auf, auch die Sonderfälle."
+      ]
+     ],
+     "nr_v01": "E2"
+    },
+    {
+     "nr": "F3",
+     "titel": "Ausnahmen und Sonderfälle",
+     "vorn": "Manche Fälle laufen anders als der Standard.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Ein Programm scheitert an allem, was nicht vorgesehen ist."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Listet die Sonderfälle auf. Legt fest, woran man sie erkennt und wer sie von Hand bearbeitet."
+      ]
+     ],
+     "nr_v01": "E3"
+    },
+    {
+     "nr": "F4",
+     "titel": "Rechtsgrundlage und Form",
+     "vorn": "Eine Vorschrift verlangt Schriftform, Unterschrift oder persönliche Prüfung.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Formvorgaben gelten auch digital. Schriftform lässt sich aber oft elektronisch ersetzen, etwa durch eine qualifizierte Signatur."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Nennt die Vorschrift. Lasst prüfen, ob und wie die Form elektronisch erfüllt werden kann."
+      ]
+     ],
+     "nr_v01": "E4"
+    },
+    {
+     "nr": "F5",
+     "titel": "Personenbezogene Daten",
+     "vorn": "Der Ablauf verarbeitet Angaben über Personen, etwa zu Gesundheit oder Bezügen.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Mit der Automatisierung ändert sich, wer oder was auf die Daten zugreift."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Bindet den Datenschutz früh ein. Das Erweiterungsset X2 hilft beim Vorbereiten."
+      ]
+     ],
+     "nr_v01": "E5"
+    },
+    {
+     "nr": "F6",
+     "titel": "Medienbruch",
+     "vorn": "Angaben wechseln das Medium, etwa von Papier zum Bildschirm.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Jeder Wechsel kostet Zeit und führt zu Fehlern. Papier kann ein Programm nicht direkt lesen."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Prüft zuerst, ob der Eingang digital und in festen Feldern kommen kann, etwa über ein Formular."
+      ]
+     ],
+     "nr_v01": "E6"
+    },
+    {
+     "nr": "F7",
+     "titel": "Änderungen am Fachverfahren",
+     "vorn": "Das Programm wird aktualisiert oder abgelöst.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Geänderte Masken können eine Automatisierung von heute auf morgen stoppen."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Fragt nach geplanten Updates. Testet nach jedem Update."
+      ]
+     ],
+     "nr_v01": "E7"
+    },
+    {
+     "nr": "F8",
+     "titel": "Änderungen an Vorschriften",
+     "vorn": "Gesetz, Tarif oder Verwaltungsvorschrift ändern sich.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Das Programm rechnet falsch, wenn seine Regeln veraltet sind."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Legt fest, wer Änderungen meldet und wer die Regeln anpasst."
+      ]
+     ],
+     "nr_v01": "E8"
+    },
+    {
+     "nr": "F9",
+     "titel": "Abhängigkeit von anderen Stellen",
+     "vorn": "Der Ablauf braucht Zulieferungen oder Zustimmungen von außen.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Was eine andere Stelle uneinheitlich liefert, könnt ihr allein nicht automatisieren."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Vereinbart mit der anderen Stelle ein festes Format und einen festen Weg."
+      ]
+     ],
+     "nr_v01": "E9"
+    },
+    {
+     "nr": "F10",
+     "titel": "Verantwortung",
+     "vorn": "Unklar ist, wer für die Automatisierung fachlich einsteht.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Ohne benannte Verantwortung bleiben Fehler und Änderungen liegen."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Benennt eine fachlich verantwortliche Person, bevor gebaut wird. Liegt die Verantwortung extern, hilft Karte G2."
+      ]
+     ],
+     "nr_v01": "E10"
+    },
+    {
+     "nr": "F11",
+     "titel": "Mitbestimmung",
+     "vorn": "Die Arbeit oder ihre Kontrolle ändert sich für Beschäftigte.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Bei neuer Technik und geänderten Arbeitsabläufen kann der Personalrat mitbestimmen."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Beteiligt den Personalrat schon in der Planung, nicht erst vor dem Start."
+      ]
+     ],
+     "nr_v01": "E11"
+    },
+    {
+     "nr": "F12",
+     "titel": "Akzeptanz im Team",
+     "vorn": "Das Team befürchtet Kontrolle, Mehrarbeit oder den Verlust von Aufgaben oder Stellen.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Wer um den Arbeitsplatz fürchtet, behält gute Ideen eher für sich."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Bittet die Leitung, offen zu sagen, was geplant ist. Beteiligt das Team an Auswahl und Test."
+      ]
+     ],
+     "nr_v01": "E12"
+    },
+    {
+     "nr": "F13",
+     "titel": "Kontakt zu Betroffenen",
+     "vorn": "Im Ablauf braucht jemand ein Gespräch oder eine Erklärung.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Nicht alles, was sich automatisieren lässt, sollte ohne Menschen laufen."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Legt fest, wo eine Ansprechperson erreichbar bleibt."
+      ]
+     ],
+     "nr_v01": "E13"
+    },
+    {
+     "nr": "F14",
+     "titel": "Erst verbessern, dann automatisieren",
+     "vorn": "Der Ablauf enthält überflüssige oder doppelte Schritte.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Ein schlechter Ablauf bleibt schlecht. Er läuft dann nur schneller."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Fragt bei jedem Schritt: Braucht es ihn noch? Automatisiert erst danach."
+      ]
+     ],
+     "nr_v01": "E14"
+    },
+    {
+     "nr": "F15",
+     "titel": "Nachvollziehbarkeit",
+     "vorn": "Später muss erklärbar sein, was mit einem Fall geschah.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Verwaltungshandeln muss überprüfbar bleiben, auch wenn ein Programm es ausführt."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Verlangt ein Protokoll: Was geschah wann, mit welchem Fall und mit welchem Ergebnis?"
+      ]
+     ],
+     "nr_v01": "E15"
+    },
+    {
+     "nr": "F16",
+     "titel": "Ausfall",
+     "vorn": "Das Programm oder ein beteiligtes System fällt aus.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Die Aufgabe bleibt bestehen, auch wenn die Technik steht."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Schreibt auf, wie der Schritt von Hand weiterläuft und wer das noch kann."
+      ]
+     ],
+     "nr_v01": "E16"
+    },
+    {
+     "nr": "F17",
+     "titel": "Zugänge und Berechtigungen",
+     "vorn": "Die Automatisierung braucht ein eigenes Konto mit Rechten in jedem beteiligten Programm.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Ohne Zugang läuft nichts. Zu weite Rechte sind ein Sicherheitsrisiko."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Klärt früh, wer Konten vergibt. Beantragt nur die Rechte, die der Ablauf braucht."
+      ]
+     ],
+     "nr_v01": "E17"
+    },
+    {
+     "nr": "F18",
+     "titel": "Testen",
+     "vorn": "Vor dem Start muss geprüft werden, ob das Ergebnis stimmt.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Ein Fehler in der Regel trifft jeden Fall, nicht nur einen."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Stellt anonymisierte Fälle mit bekanntem Ergebnis bereit, auch Sonderfälle. Beurteilt das Ergebnis selbst."
+      ]
+     ],
+     "nr_v01": "E18"
+    },
+    {
+     "nr": "F19",
+     "titel": "Pflege und Wartung",
+     "vorn": "Eine Automatisierung muss nach dem Start betreut und angepasst werden.",
+     "hinten": [
+      [
+       "Warum das wichtig ist",
+       "Programme, Regeln und Formulare ändern sich. Ohne Pflege wird das Ergebnis falsch."
+      ],
+      [
+       "Was ihr tun könnt",
+       "Legt fest, wer die Automatisierung betreut und wer Änderungen im Fachbereich meldet."
+      ]
+     ],
+     "nr_v01": "E19"
+    }
+   ]
+  },
+  {
+   "kuerzel": "G",
+   "frage": "Wer ist beteiligt?",
+   "untertitel": "Acht Rollen, die ihr früh kennen solltet.",
+   "nutzung": "Legt die Rollen aus, die euer Vorhaben berührt. Schreibt zu jeder einen Namen.",
+   "farbname": "Braun",
+   "farbe": "#8C3E16",
+   "cmyk": [
+    0,
+    55,
+    80,
+    50
+   ],
+   "icon": "personen",
+   "erweiterung": false,
+   "kuerzel_v01": "H",
+   "karten": [
+    {
+     "nr": "G1",
+     "titel": "Sachbearbeitung",
+     "vorn": "Die Personen, die den Ablauf täglich ausführen.",
+     "hinten": [
+      [
+       "Das bringt die Rolle ein",
+       "Kennt Schritte, Sonderfälle und Stolpersteine. Trifft die Entscheidung im Einzelfall und testet das Ergebnis."
+      ],
+      [
+       "Einbinden",
+       "Von Anfang an."
+      ]
+     ],
+     "nr_v01": "H1"
+    },
+    {
+     "nr": "G2",
+     "titel": "Prozessverantwortung",
+     "vorn": "Die Person, die für den Ablauf fachlich einsteht. Sie kann auch außerhalb der Dienststelle sitzen.",
+     "hinten": [
+      [
+       "Das bringt die Rolle ein",
+       "Entscheidet über Änderungen am Ablauf und nimmt das Ergebnis ab. Bei externer Verantwortung: Änderungen dort abstimmen."
+      ],
+      [
+       "Einbinden",
+       "Bevor ihr den Ablauf für die IT beschreibt."
+      ]
+     ],
+     "nr_v01": "H2"
+    },
+    {
+     "nr": "G3",
+     "titel": "Führungskraft",
+     "vorn": "Die Leitung des Teams oder Referats.",
+     "hinten": [
+      [
+       "Das bringt die Rolle ein",
+       "Gibt Zeit und Priorität. Klärt, was die Automatisierung für das Team bedeutet, und wägt Kosten und Nutzen ab."
+      ],
+      [
+       "Einbinden",
+       "Vor dem Workshop."
+      ]
+     ],
+     "nr_v01": "H3"
+    },
+    {
+     "nr": "G4",
+     "titel": "Automatisierungsteam",
+     "vorn": "Die Stelle, die Vorhaben prüft und umsetzt.",
+     "hinten": [
+      [
+       "Das bringt die Rolle ein",
+       "Prüft die Machbarkeit, wählt die Technik, baut und testet."
+      ],
+      [
+       "Einbinden",
+       "Sobald der Steckbrief fertig ist."
+      ]
+     ],
+     "nr_v01": "H4"
+    },
+    {
+     "nr": "G5",
+     "titel": "IT-Betrieb und Fachverfahrensbetreuung",
+     "vorn": "Die Stellen, die Programme bereitstellen und betreuen.",
+     "hinten": [
+      [
+       "Das bringt die Rolle ein",
+       "Kennt Zugänge, Rechte, Schnittstellen und Termine für Updates."
+      ],
+      [
+       "Einbinden",
+       "Sobald feststeht, welche Programme beteiligt sind."
+      ]
+     ],
+     "nr_v01": "H5"
+    },
+    {
+     "nr": "G6",
+     "titel": "Datenschutz",
+     "vorn": "Die oder der behördliche Datenschutzbeauftragte.",
+     "hinten": [
+      [
+       "Das bringt die Rolle ein",
+       "Berät, ob und unter welchen Bedingungen die Daten verarbeitet werden dürfen."
+      ],
+      [
+       "Einbinden",
+       "Sobald ihr Karte F5 gezogen habt."
+      ]
+     ],
+     "nr_v01": "H6"
+    },
+    {
+     "nr": "G7",
+     "titel": "Informationssicherheit",
+     "vorn": "Die Stelle für IT-Sicherheit.",
+     "hinten": [
+      [
+       "Das bringt die Rolle ein",
+       "Macht Vorgaben für Konten, Rechte und Protokolle."
+      ],
+      [
+       "Einbinden",
+       "Bevor gebaut wird."
+      ]
+     ],
+     "nr_v01": "H7"
+    },
+    {
+     "nr": "G8",
+     "titel": "Personalrat",
+     "vorn": "Die Vertretung der Beschäftigten.",
+     "hinten": [
+      [
+       "Das bringt die Rolle ein",
+       "Vertritt die Beschäftigten, wenn sich Arbeitsabläufe ändern oder neue Technik eingeführt wird."
+      ],
+      [
+       "Einbinden",
+       "Früh, bevor entschieden ist."
+      ]
+     ],
+     "nr_v01": "H8"
+    }
+   ]
+  },
+  {
+   "kuerzel": "H",
+   "frage": "Wie beschreibe ich es für die IT?",
+   "untertitel": "Dreizehn Angaben, mit denen die IT euer Vorhaben prüfen kann.",
+   "nutzung": "Beantwortet die Karten der Reihe nach. Zusammen ergeben sie den Potenzialsteckbrief.",
+   "farbname": "Türkis",
+   "farbe": "#17A279",
+   "cmyk": [
+    90,
+    0,
+    45,
+    10
+   ],
+   "icon": "dokument",
+   "erweiterung": false,
+   "kuerzel_v01": "G",
+   "karten": [
+    {
+     "nr": "H1",
+     "titel": "Name",
+     "vorn": "Gib dem Vorhaben einen Namen aus Tätigkeit und Gegenstand.",
+     "hinten": [
+      [
+       "Beispielantwort",
+       "„Bankverbindungen aus Änderungsmeldungen übernehmen“, nicht „Automatisierung Stammdaten“."
+      ],
+      [
+       "Das erkennt die IT daran",
+       "Worum es geht und wo das Vorhaben endet."
+      ]
+     ],
+     "nr_v01": "G1"
+    },
+    {
+     "nr": "H2",
+     "titel": "Anlass",
+     "vorn": "Was stört heute? Oder: Wofür möchtet ihr Zeit gewinnen, obwohl es gut läuft?",
+     "hinten": [
+      [
+       "Beispielantwort",
+       "„Jede Meldung wird zweimal abgetippt.“ Oder: „Es läuft gut, aber wir brauchen die Zeit für Beratung.“"
+      ],
+      [
+       "Das erkennt die IT daran",
+       "Welches Ziel ihr verfolgt und wie dringend es ist."
+      ]
+     ],
+     "nr_v01": "G2"
+    },
+    {
+     "nr": "H3",
+     "titel": "Auslöser",
+     "vorn": "Womit beginnt der Ablauf?",
+     "hinten": [
+      [
+       "Beispielantwort",
+       "„Eine Änderungsmeldung geht als Formular im Funktionspostfach ein.“"
+      ],
+      [
+       "Das erkennt die IT daran",
+       "Wie die Automatisierung gestartet wird."
+      ]
+     ],
+     "nr_v01": "G3"
+    },
+    {
+     "nr": "H4",
+     "titel": "Ergebnis",
+     "vorn": "Was liegt am Ende vor?",
+     "hinten": [
+      [
+       "Beispielantwort",
+       "„Die neue Bankverbindung ist gespeichert, die Person hat eine Bestätigung.“"
+      ],
+      [
+       "Das erkennt die IT daran",
+       "Woran sich der Erfolg prüfen lässt."
+      ]
+     ],
+     "nr_v01": "G4"
+    },
+    {
+     "nr": "H5",
+     "titel": "Schritte",
+     "vorn": "Beschreibe einen echten Fall in fünf bis sieben Sätzen: Wer tut was womit?",
+     "hinten": [
+      [
+       "Beispielantwort",
+       "„Ich öffne die Meldung im Postfach. Ich suche die Person im Abrechnungssystem. Ich trage die neue IBAN ein …“"
+      ],
+      [
+       "Das erkennt die IT daran",
+       "Den Ablauf und seine Bausteine. Legt die passenden Karten der Kategorie E daneben."
+      ]
+     ],
+     "nr_v01": "G5"
+    },
+    {
+     "nr": "H6",
+     "titel": "Regeln",
+     "vorn": "Welche Wenn-dann-Regeln gelten?",
+     "hinten": [
+      [
+       "Beispielantwort",
+       "„Wenn die IBAN ungültig ist, dann geht die Meldung zurück an die Person.“"
+      ],
+      [
+       "Das erkennt die IT daran",
+       "Welche Logik das Programm abbilden muss."
+      ]
+     ],
+     "nr_v01": "G6"
+    },
+    {
+     "nr": "H7",
+     "titel": "Ausnahmen",
+     "vorn": "Welche Fälle laufen anders, und wie oft?",
+     "hinten": [
+      [
+       "Beispielantwort",
+       "„Auslandskonten, etwa 5 von 100. Die bearbeite ich von Hand.“"
+      ],
+      [
+       "Das erkennt die IT daran",
+       "Welche Fälle weiter ein Mensch bearbeitet."
+      ]
+     ],
+     "nr_v01": "G7"
+    },
+    {
+     "nr": "H8",
+     "titel": "Daten",
+     "vorn": "Welche Angaben werden gebraucht, und in welcher Form kommen sie an?",
+     "hinten": [
+      [
+       "Beispielantwort",
+       "„Name, Personalnummer und IBAN. Sie stehen in festen Feldern im Formular.“"
+      ],
+      [
+       "Das erkennt die IT daran",
+       "Welche Daten gebraucht werden und ob sie strukturiert vorliegen."
+      ]
+     ],
+     "nr_v01": "G8"
+    },
+    {
+     "nr": "H9",
+     "titel": "Programme",
+     "vorn": "In welchen Programmen arbeitest du dabei?",
+     "hinten": [
+      [
+       "Beispielantwort",
+       "„Outlook, das Abrechnungssystem und eine Excel-Liste.“"
+      ],
+      [
+       "Das erkennt die IT daran",
+       "Welche Zugänge nötig sind und wo es Schnittstellen geben könnte."
+      ]
+     ],
+     "nr_v01": "G9"
+    },
+    {
+     "nr": "H10",
+     "titel": "Mengen und Zeiten",
+     "vorn": "Wie viele Fälle, wie lange je Fall, wann gehäuft?",
+     "hinten": [
+      [
+       "Beispielantwort",
+       "„120 im Monat, 5 Minuten je Fall, gehäuft zum Monatsanfang.“"
+      ],
+      [
+       "Das erkennt die IT daran",
+       "Ob der Nutzen den Aufwand übersteigt."
+      ]
+     ],
+     "nr_v01": "G10"
+    },
+    {
+     "nr": "H11",
+     "titel": "Beteiligte",
+     "vorn": "Wer arbeitet mit, wer muss zustimmen?",
+     "hinten": [
+      [
+       "Beispielantwort",
+       "„Zwei Kolleginnen im Team. Die Teamleitung gibt frei. Die Meldung kommt aus den Dienststellen.“"
+      ],
+      [
+       "Das erkennt die IT daran",
+       "Mit wem sie sprechen muss, auch außerhalb des Teams."
+      ]
+     ],
+     "nr_v01": "G11"
+    },
+    {
+     "nr": "H12",
+     "titel": "Belege",
+     "vorn": "Was kannst du zeigen?",
+     "hinten": [
+      [
+       "Beispielantwort",
+       "„Das leere Formular, ein Bildschirmfoto der Maske und einen anonymisierten Beispielfall.“"
+      ],
+      [
+       "Das erkennt die IT daran",
+       "Wie der Ablauf in der Praxis aussieht."
+      ]
+     ],
+     "nr_v01": "G12"
+    },
+    {
+     "nr": "H13",
+     "titel": "Offene Fragen",
+     "vorn": "Was weißt du noch nicht, und was brauchst du von der IT?",
+     "hinten": [
+      [
+       "Beispielantwort",
+       "„Gibt es eine Schnittstelle? Bitte prüft, ob das machbar ist.“"
+      ],
+      [
+       "Das erkennt die IT daran",
+       "Was als Nächstes zu tun ist."
+      ]
+     ],
+     "nr_v01": "G13"
+    }
+   ]
+  },
+  {
+   "kuerzel": "I",
+   "frage": "Was sind typische Beispiele?",
+   "untertitel": "Zwanzig Klassiker, die anderswo schon automatisiert laufen, und drei Beispiele aus dem eigenen Haus.",
+   "nutzung": "Blättert die Karten durch. Legt jede zur Seite, bei der ihr denkt: Das machen wir auch.",
+   "farbname": "Petrol",
+   "farbe": "#006A67",
+   "cmyk": [
+    100,
+    10,
+    35,
+    35
+   ],
+   "icon": "gluehbirne",
+   "erweiterung": false,
+   "kuerzel_v01": "I",
+   "karten": [
+    {
+     "nr": "I1",
+     "titel": "Posteingang verteilen",
+     "vorn": "Eingänge im gemeinsamen Outlook-Postfach werden sortiert und zugewiesen.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Nach Betreff, Absender oder Aktenzeichen geht jede Nachricht an das richtige Team."
+      ],
+      [
+       "Frage an dich",
+       "Wer sortiert heute das Postfach, und wie lange?"
+      ],
+      [
+       "Passende Karten",
+       "E17 Dokument lesen, E15 Sortieren und zuweisen"
+      ]
+     ],
+     "nr_v01": "I15"
+    },
+    {
+     "nr": "I2",
+     "titel": "E-Mail-Eingänge verarbeiten",
+     "vorn": "Eingehende E-Mails werden automatisiert verarbeitet, auch solche aus einem Online-Formular in KOGIS.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Das Formular erzeugt E-Mails, die immer gleich aufgebaut sind. Ihre Angaben werden ausgelesen und weiterverarbeitet."
+      ],
+      [
+       "Frage an dich",
+       "Welche E-Mails kommen immer im selben Aufbau an?"
+      ],
+      [
+       "Passende Karten",
+       "E17 Dokument lesen, E4 Daten auslesen, E15 Sortieren und zuweisen"
+      ]
+     ],
+     "gruppe": "Aus dem Automatisierungslabor",
+     "nr_v01": "I22"
+    },
+    {
+     "nr": "I3",
+     "titel": "Dateien in KOGIS ablegen",
+     "vorn": "Dateien werden automatisiert im Content-Management-System abgelegt.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Bereitgestellte Dateien werden ohne Handarbeit an der vorgesehenen Stelle in KOGIS gespeichert."
+      ],
+      [
+       "Frage an dich",
+       "Welche Dateien lädst du regelmäßig von Hand hoch oder legst sie ab?"
+      ],
+      [
+       "Passende Karten",
+       "E10 Dateien übertragen, E9 Daten ablegen"
+      ]
+     ],
+     "gruppe": "Aus dem Automatisierungslabor",
+     "nr_v01": "I21"
+    },
+    {
+     "nr": "I4",
+     "titel": "Termine markieren",
+     "vorn": "Termine im Terminmanagementsystem werden automatisiert gekennzeichnet.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Einträge, die festen Merkmalen entsprechen, erhalten ohne Handarbeit eine Markierung."
+      ],
+      [
+       "Frage an dich",
+       "Welche Einträge kennzeichnest oder pflegst du regelmäßig von Hand?"
+      ],
+      [
+       "Passende Karten",
+       "E1 Fachverfahren bedienen, E5 Daten ändern"
+      ]
+     ],
+     "gruppe": "Aus dem Automatisierungslabor",
+     "nr_v01": "I23"
+    },
+    {
+     "nr": "I5",
+     "titel": "Eingang bestätigen",
+     "vorn": "Wer etwas einreicht, bekommt eine Bestätigung.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Sobald der Antrag eingeht, geht eine Standardnachricht mit Aktenzeichen hinaus."
+      ],
+      [
+       "Frage an dich",
+       "Welche Bestätigungen schreibst du heute von Hand?"
+      ],
+      [
+       "Passende Karten",
+       "E18 Nachricht versenden"
+      ]
+     ],
+     "nr_v01": "I1"
+    },
+    {
+     "nr": "I6",
+     "titel": "Online-Antrag übernehmen",
+     "vorn": "Angaben aus einem Formular werden ins Fachverfahren übertragen.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Die Formulardaten legen von selbst einen Fall an; niemand tippt ab."
+      ],
+      [
+       "Frage an dich",
+       "Welche Formulare tippst du ab?"
+      ],
+      [
+       "Passende Karten",
+       "E2 Daten erfassen, E1 Fachverfahren bedienen"
+      ]
+     ],
+     "nr_v01": "I2"
+    },
+    {
+     "nr": "I7",
+     "titel": "Adresse und Bankverbindung ändern",
+     "vorn": "Gemeldete Änderungen an Stammdaten werden eingetragen.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Die Meldung wird geprüft, der Datensatz geändert, die Person informiert."
+      ],
+      [
+       "Frage an dich",
+       "Wie viele Änderungsmeldungen kommen im Monat?"
+      ],
+      [
+       "Passende Karten",
+       "E8 Daten prüfen, E5 Daten ändern, E18 Nachricht versenden"
+      ]
+     ],
+     "nr_v01": "I3"
+    },
+    {
+     "nr": "I8",
+     "titel": "Listen einspielen",
+     "vorn": "Gemeldete Tabellen werden in ein Programm übernommen.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Die Liste wird in das Importformat gebracht und in einem Durchgang verarbeitet."
+      ],
+      [
+       "Frage an dich",
+       "Welche Listen bekommst du regelmäßig von anderen Stellen?"
+      ],
+      [
+       "Passende Karten",
+       "E6 Daten umwandeln, E2 Daten erfassen"
+      ]
+     ],
+     "nr_v01": "I4"
+    },
+    {
+     "nr": "I9",
+     "titel": "Zwei Systeme abgleichen",
+     "vorn": "Angaben in zwei Programmen werden auf Übereinstimmung geprüft.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Ein nächtlicher Lauf vergleicht beide Bestände und liefert eine Liste der Abweichungen."
+      ],
+      [
+       "Frage an dich",
+       "Wo vergleichst du Listen von Hand?"
+      ],
+      [
+       "Passende Karten",
+       "E4 Daten auslesen, E7 Daten abgleichen"
+      ]
+     ],
+     "nr_v01": "I5"
+    },
+    {
+     "nr": "I10",
+     "titel": "Rechnungen erfassen",
+     "vorn": "Eingehende Rechnungen werden gelesen, zugeordnet und zur Freigabe gegeben.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Betrag, Datum und Absender werden ausgelesen; die Rechnung geht an die zuständige Person."
+      ],
+      [
+       "Frage an dich",
+       "Wie kommen Rechnungen bei dir an?"
+      ],
+      [
+       "Passende Karten",
+       "E17 Dokument lesen, E2 Daten erfassen, E20 Weiterleiten und freigeben"
+      ]
+     ],
+     "nr_v01": "I6"
+    },
+    {
+     "nr": "I11",
+     "titel": "Reisekosten abrechnen",
+     "vorn": "Anträge werden geprüft, berechnet und zur Zahlung gegeben.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Pflichtangaben und Sätze werden geprüft, der Betrag berechnet, Standardfälle zur Freigabe vorgelegt."
+      ],
+      [
+       "Frage an dich",
+       "Welcher Teil der Prüfung folgt festen Sätzen?"
+      ],
+      [
+       "Passende Karten",
+       "E8 Daten prüfen, E13 Berechnen, E21 Zahlung oder Buchung anstoßen"
+      ]
+     ],
+     "nr_v01": "I7"
+    },
+    {
+     "nr": "I12",
+     "titel": "Abwesenheiten genehmigen",
+     "vorn": "Urlaubs- und Abwesenheitsanträge laufen digital zur Genehmigung.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Der Antrag geht an die Führungskraft und nach Freigabe in die Zeiterfassung."
+      ],
+      [
+       "Frage an dich",
+       "Welche Anträge laufen noch als Papier oder Mail um?"
+      ],
+      [
+       "Passende Karten",
+       "E20 Weiterleiten und freigeben, E5 Daten ändern"
+      ]
+     ],
+     "nr_v01": "I8"
+    },
+    {
+     "nr": "I13",
+     "titel": "Neue Beschäftigte einrichten",
+     "vorn": "Zum Eintritt werden Stammdaten, Konten und Unterlagen angelegt.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Aus einem Datensatz entstehen die Einträge in allen beteiligten Programmen."
+      ],
+      [
+       "Frage an dich",
+       "In wie vielen Programmen legst du dieselbe Person an?"
+      ],
+      [
+       "Passende Karten",
+       "E2 Daten erfassen, E1 Fachverfahren bedienen, E16 Dokument erstellen"
+      ]
+     ],
+     "nr_v01": "I9"
+    },
+    {
+     "nr": "I14",
+     "titel": "Austritt abwickeln",
+     "vorn": "Zum Austritt werden Daten geändert, Zugänge beendet, Unterlagen erstellt.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Eine Checkliste läuft von selbst ab und meldet, was offen ist."
+      ],
+      [
+       "Frage an dich",
+       "Was wird beim Austritt gelegentlich vergessen?"
+      ],
+      [
+       "Passende Karten",
+       "E5 Daten ändern, E16 Dokument erstellen, E11 Archivieren und löschen"
+      ]
+     ],
+     "nr_v01": "I10"
+    },
+    {
+     "nr": "I15",
+     "titel": "Bescheinigungen ausstellen",
+     "vorn": "Standardbescheinigungen entstehen auf Anforderung.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Die Bescheinigung wird aus Vorlage und Stammdaten erzeugt und bereitgestellt."
+      ],
+      [
+       "Frage an dich",
+       "Welche Bescheinigungen stellst du immer wieder aus?"
+      ],
+      [
+       "Passende Karten",
+       "E4 Daten auslesen, E16 Dokument erstellen"
+      ]
+     ],
+     "nr_v01": "I11"
+    },
+    {
+     "nr": "I16",
+     "titel": "Serienschreiben versenden",
+     "vorn": "Viele Personen erhalten ein gleichartiges Schreiben.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Aus einer Liste entstehen alle Schreiben in einem Durchgang und werden versandt."
+      ],
+      [
+       "Frage an dich",
+       "Welche Mitteilungen gehen jährlich an alle?"
+      ],
+      [
+       "Passende Karten",
+       "E16 Dokument erstellen, E18 Nachricht versenden"
+      ]
+     ],
+     "nr_v01": "I12"
+    },
+    {
+     "nr": "I17",
+     "titel": "Unterlagen nachfordern",
+     "vorn": "Fehlt etwas, wird es mit Frist angefordert.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Die Vollständigkeitsprüfung löst Schreiben und Wiedervorlage aus."
+      ],
+      [
+       "Frage an dich",
+       "Wie oft sind Anträge unvollständig?"
+      ],
+      [
+       "Passende Karten",
+       "E8 Daten prüfen, E16 Dokument erstellen, E19 Fristen überwachen"
+      ]
+     ],
+     "nr_v01": "I13"
+    },
+    {
+     "nr": "I18",
+     "titel": "Fristen überwachen",
+     "vorn": "Termine und Wiedervorlagen werden im Blick behalten.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Das Programm erinnert rechtzeitig und warnt bei Fristgefahr."
+      ],
+      [
+       "Frage an dich",
+       "Welche Fristen führst du in einer eigenen Liste?"
+      ],
+      [
+       "Passende Karten",
+       "E19 Fristen überwachen"
+      ]
+     ],
+     "nr_v01": "I14"
+    },
+    {
+     "nr": "I19",
+     "titel": "Zahlungseingänge zuordnen",
+     "vorn": "Eingegangene Zahlungen werden offenen Forderungen zugeordnet.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Betrag und Verwendungszweck werden abgeglichen; Unklares wird vorgelegt."
+      ],
+      [
+       "Frage an dich",
+       "Wie viele Zahlungen ordnest du von Hand zu?"
+      ],
+      [
+       "Passende Karten",
+       "E7 Daten abgleichen, E5 Daten ändern"
+      ]
+     ],
+     "nr_v01": "I16"
+    },
+    {
+     "nr": "I20",
+     "titel": "Berichte und Meldungen erstellen",
+     "vorn": "Regelmäßige Berichte und Statistikmeldungen entstehen aus vorhandenen Daten.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Zum Stichtag werden die Zahlen gezogen, zusammengestellt und versandt."
+      ],
+      [
+       "Frage an dich",
+       "Welchen Bericht baust du jeden Monat neu?"
+      ],
+      [
+       "Passende Karten",
+       "E4 Daten auslesen, E22 Auswerten und berichten"
+      ]
+     ],
+     "nr_v01": "I17"
+    },
+    {
+     "nr": "I21",
+     "titel": "Daten umziehen",
+     "vorn": "Bei einem Systemwechsel werden Bestände übertragen.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Datensätze werden aus dem alten Programm gelesen und im neuen angelegt."
+      ],
+      [
+       "Frage an dich",
+       "Steht eine Umstellung an, bei der abgetippt werden müsste?"
+      ],
+      [
+       "Passende Karten",
+       "E4 Daten auslesen, E6 Daten umwandeln, E2 Daten erfassen"
+      ]
+     ],
+     "nr_v01": "I18"
+    },
+    {
+     "nr": "I22",
+     "titel": "Dubletten bereinigen",
+     "vorn": "Doppelte oder widersprüchliche Datensätze werden gefunden.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Ein Lauf sucht nach gleichen Merkmalen und legt Treffer zur Entscheidung vor."
+      ],
+      [
+       "Frage an dich",
+       "Wo gibt es Personen oder Fälle doppelt?"
+      ],
+      [
+       "Passende Karten",
+       "E7 Daten abgleichen, E5 Daten ändern"
+      ]
+     ],
+     "nr_v01": "I19"
+    },
+    {
+     "nr": "I23",
+     "titel": "Standardauskünfte geben",
+     "vorn": "Häufige Fragen zum Stand eines Vorgangs werden beantwortet.",
+     "hinten": [
+      [
+       "So läuft es automatisiert",
+       "Der Bearbeitungsstand wird abgefragt und als Nachricht oder im Portal bereitgestellt."
+      ],
+      [
+       "Frage an dich",
+       "Welche Frage beantwortest du jede Woche mehrfach?"
+      ],
+      [
+       "Passende Karten",
+       "E12 Informationen zusammentragen, E18 Nachricht versenden"
+      ]
+     ],
+     "nr_v01": "I20"
+    }
+   ]
+  },
+  {
+   "kuerzel": "X1",
+   "frage": "Welche Risiken gibt es?",
+   "untertitel": "Zehn Karten, um Risiken zu finden, zu bewerten und zu begrenzen.",
+   "nutzung": "Nutzt das Set, wenn Fehler spürbare Folgen für Betroffene oder Geld hätten.",
+   "farbname": "Orange",
+   "farbe": "#F45C00",
+   "cmyk": [
+    0,
+    62,
+    100,
+    0
+   ],
+   "icon": "schild",
+   "erweiterung": true,
+   "karten": [
+    {
+     "nr": "X1.1",
+     "titel": "Risiko benennen",
+     "vorn": "Ein Risiko ist ein mögliches Ereignis mit unerwünschter Folge.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Was könnte schiefgehen, und wen träfe es?"
+      ],
+      [
+       "So geht ihr vor",
+       "Als Satz schreiben: „Wenn …, dann …“."
+      ]
+     ],
+     "nr_v01": "X1.1"
+    },
+    {
+     "nr": "X1.2",
+     "titel": "Wahrscheinlichkeit",
+     "vorn": "Wie oft ist mit dem Ereignis zu rechnen?",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Ist es schon einmal passiert? Wie oft im Jahr?"
+      ],
+      [
+       "So geht ihr vor",
+       "Drei Stufen genügen: selten, gelegentlich, häufig."
+      ]
+     ],
+     "nr_v01": "X1.2"
+    },
+    {
+     "nr": "X1.3",
+     "titel": "Schadenshöhe",
+     "vorn": "Wie schwer wären die Folgen?",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Trifft es eine Person oder alle Fälle? Lässt es sich rückgängig machen?"
+      ],
+      [
+       "So geht ihr vor",
+       "Drei Stufen: gering, spürbar, schwer. Zusammen mit X1.2 ergibt sich die Rangfolge."
+      ]
+     ],
+     "nr_v01": "X1.3"
+    },
+    {
+     "nr": "X1.4",
+     "titel": "Fehler in der Regel",
+     "vorn": "Eine falsch hinterlegte Regel wird auf jeden Fall angewendet.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Was passiert, wenn die Regel falsch ist und es wochenlang niemand merkt?"
+      ],
+      [
+       "Beispiel",
+       "Ein falscher Satz in der Tabelle führt zu hunderten falschen Beträgen."
+      ]
+     ],
+     "nr_v01": "X1.4"
+    },
+    {
+     "nr": "X1.5",
+     "titel": "Falsche Eingangsdaten",
+     "vorn": "Das Programm verarbeitet, was es bekommt, auch wenn es falsch ist.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wer prüft die Angaben, bevor das Programm sie übernimmt?"
+      ],
+      [
+       "Beispiel",
+       "Eine fehlerhafte Meldeliste wird ungeprüft eingespielt."
+      ]
+     ],
+     "nr_v01": "X1.5"
+    },
+    {
+     "nr": "X1.6",
+     "titel": "Stillstand",
+     "vorn": "Die Automatisierung fällt aus oder läuft unbemerkt nicht.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wie schnell fällt ein Ausfall auf, und wer springt ein?"
+      ],
+      [
+       "Beispiel",
+       "Nach einem Update läuft der nächtliche Lauf nicht; es fällt erst am Stichtag auf."
+      ]
+     ],
+     "nr_v01": "X1.6"
+    },
+    {
+     "nr": "X1.7",
+     "titel": "Verlorenes Wissen",
+     "vorn": "Niemand kann den Schritt noch von Hand ausführen.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wer könnte den Ablauf in einem Jahr noch erklären?"
+      ],
+      [
+       "So geht ihr vor",
+       "Beschreibung aktuell halten; Handbetrieb gelegentlich üben."
+      ]
+     ],
+     "nr_v01": "X1.7"
+    },
+    {
+     "nr": "X1.8",
+     "titel": "Kontrolle einbauen",
+     "vorn": "Prüfungen fangen Fehler ab, bevor sie wirken.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "An welcher Stelle wäre ein Fehler am teuersten?"
+      ],
+      [
+       "So geht ihr vor",
+       "Freigabe durch eine Person, Stichprobe, Grenzwert mit Stopp."
+      ]
+     ],
+     "nr_v01": "X1.8"
+    },
+    {
+     "nr": "X1.9",
+     "titel": "Risiko zuordnen",
+     "vorn": "Jedes Risiko hat eine Person, die es im Blick behält.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wer merkt es zuerst, und wer darf handeln?"
+      ],
+      [
+       "So geht ihr vor",
+       "Name und Vertretung neben das Risiko schreiben."
+      ]
+     ],
+     "nr_v01": "X1.9"
+    },
+    {
+     "nr": "X1.10",
+     "titel": "Restrisiko",
+     "vorn": "Was nach allen Maßnahmen bleibt, wird bewusst getragen.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Ist das verbleibende Risiko kleiner als das der Handarbeit heute?"
+      ],
+      [
+       "Beispiel",
+       "Auch Handarbeit hat eine Fehlerquote; der Vergleich gehört dazu."
+      ]
+     ],
+     "nr_v01": "X1.10"
+    }
+   ],
+   "kuerzel_v01": "X1"
+  },
+  {
+   "kuerzel": "X2",
+   "frage": "Was gilt beim Datenschutz?",
+   "untertitel": "Zwölf Grundbegriffe für Vorhaben mit personenbezogenen Daten.",
+   "nutzung": "Nutzt das Set, sobald Karte F5 gezogen wurde; es ersetzt nicht die Datenschutzbeauftragte.",
+   "farbname": "Nachtblau",
+   "farbe": "#001474",
+   "cmyk": [
+    100,
+    85,
+    0,
+    25
+   ],
+   "icon": "schloss",
+   "erweiterung": true,
+   "karten": [
+    {
+     "nr": "X2.1",
+     "titel": "Personenbezogene Daten",
+     "vorn": "Alle Angaben, die sich auf eine bestimmte oder bestimmbare Person beziehen.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Kommen Name, Personalnummer, Anschrift oder Bankverbindung vor?"
+      ],
+      [
+       "Fundstelle",
+       "Art. 4 Nr. 1 DSGVO"
+      ]
+     ],
+     "nr_v01": "X2.1"
+    },
+    {
+     "nr": "X2.2",
+     "titel": "Besondere Kategorien",
+     "vorn": "Angaben etwa zu Gesundheit, Religion oder Gewerkschaftszugehörigkeit sind besonders geschützt.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Enthält der Ablauf Gesundheitsdaten, zum Beispiel in Belegen?"
+      ],
+      [
+       "Fundstelle",
+       "Art. 9 DSGVO"
+      ]
+     ],
+     "nr_v01": "X2.2"
+    },
+    {
+     "nr": "X2.3",
+     "titel": "Rechtsgrundlage",
+     "vorn": "Jede Verarbeitung braucht eine Erlaubnis, in der Verwaltung meist eine gesetzliche Aufgabe.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Auf welche Vorschrift stützt sich die Verarbeitung heute?"
+      ],
+      [
+       "Fundstelle",
+       "Art. 6 Abs. 1 Buchst. c und e, Abs. 3 DSGVO"
+      ]
+     ],
+     "nr_v01": "X2.3"
+    },
+    {
+     "nr": "X2.4",
+     "titel": "Zweckbindung",
+     "vorn": "Daten dürfen grundsätzlich nur für den Zweck verwendet werden, für den sie erhoben wurden.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Nutzt die Automatisierung Daten für etwas Neues?"
+      ],
+      [
+       "Fundstelle",
+       "Art. 5 Abs. 1 Buchst. b DSGVO"
+      ]
+     ],
+     "nr_v01": "X2.4"
+    },
+    {
+     "nr": "X2.5",
+     "titel": "Datenminimierung",
+     "vorn": "Verarbeitet wird nur, was für die Aufgabe nötig ist.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Liest das Programm mehr Angaben, als der Schritt braucht?"
+      ],
+      [
+       "Fundstelle",
+       "Art. 5 Abs. 1 Buchst. c DSGVO"
+      ]
+     ],
+     "nr_v01": "X2.5"
+    },
+    {
+     "nr": "X2.6",
+     "titel": "Automatisierte Einzelentscheidung",
+     "vorn": "Entscheidungen mit rechtlicher Wirkung dürfen grundsätzlich nicht allein automatisiert fallen.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Entscheidet am Ende ein Mensch oder das Programm?"
+      ],
+      [
+       "Fundstelle",
+       "Art. 22 DSGVO; für Bescheide § 35a VwVfG"
+      ]
+     ],
+     "nr_v01": "X2.6"
+    },
+    {
+     "nr": "X2.7",
+     "titel": "Verzeichnis der Verarbeitungen",
+     "vorn": "Jede Verarbeitung ist im Verzeichnis der Behörde beschrieben.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Ist der Ablauf dort eingetragen, und ändert die Automatisierung den Eintrag?"
+      ],
+      [
+       "Fundstelle",
+       "Art. 30 DSGVO"
+      ]
+     ],
+     "nr_v01": "X2.7"
+    },
+    {
+     "nr": "X2.8",
+     "titel": "Folgenabschätzung",
+     "vorn": "Bei voraussichtlich hohem Risiko für Betroffene ist vorab eine Datenschutz-Folgenabschätzung nötig.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Geht es um viele Personen, sensible Daten oder neue Technik?"
+      ],
+      [
+       "Fundstelle",
+       "Art. 35 DSGVO"
+      ]
+     ],
+     "nr_v01": "X2.8"
+    },
+    {
+     "nr": "X2.9",
+     "titel": "Zugriff und Rechte",
+     "vorn": "Auch ein Programm bekommt nur die Rechte, die seine Aufgabe erfordert.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Unter welchem Konto läuft die Automatisierung, und was darf es sehen?"
+      ],
+      [
+       "Fundstelle",
+       "Art. 5 Abs. 1 Buchst. f und Art. 32 DSGVO"
+      ]
+     ],
+     "nr_v01": "X2.9"
+    },
+    {
+     "nr": "X2.10",
+     "titel": "Protokollierung",
+     "vorn": "Zugriffe und Änderungen sind nachvollziehbar; das Protokoll selbst enthält Personendaten.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Was wird protokolliert, wer darf es lesen, wann wird es gelöscht?"
+      ],
+      [
+       "Fundstelle",
+       "nicht ausdrücklich geregelt; folgt aus Art. 5 Abs. 2 und Art. 32 DSGVO"
+      ]
+     ],
+     "nr_v01": "X2.10"
+    },
+    {
+     "nr": "X2.11",
+     "titel": "Löschfristen",
+     "vorn": "Daten werden nicht länger gespeichert als nötig.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Entstehen Kopien, Zwischendateien oder Listen, und wer löscht sie?"
+      ],
+      [
+       "Fundstelle",
+       "Art. 5 Abs. 1 Buchst. e DSGVO"
+      ]
+     ],
+     "nr_v01": "X2.11"
+    },
+    {
+     "nr": "X2.12",
+     "titel": "Auftragsverarbeitung",
+     "vorn": "Verarbeitet ein Dienstleister Daten im Auftrag, braucht es in der Regel einen Vertrag.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Läuft die Lösung bei einem Anbieter oder in einer Cloud?"
+      ],
+      [
+       "Fundstelle",
+       "Art. 28 Abs. 3 DSGVO"
+      ]
+     ],
+     "nr_v01": "X2.12"
+    }
+   ],
+   "kuerzel_v01": "X2"
+  },
+  {
+   "kuerzel": "X3",
+   "frage": "Wie ist der Prozess aufgestellt?",
+   "untertitel": "Zwölf Begriffe, um einen Ablauf sauber zu erfassen.",
+   "nutzung": "Nutzt das Set, wenn der Ablauf unklar ist oder jede Person ihn anders macht.",
+   "farbname": "Tannengrün",
+   "farbe": "#115F00",
+   "cmyk": [
+    90,
+    15,
+    100,
+    40
+   ],
+   "icon": "ablauf",
+   "erweiterung": true,
+   "karten": [
+    {
+     "nr": "X3.1",
+     "titel": "Prozesslandkarte",
+     "vorn": "Die Übersicht aller Prozesse einer Organisation und ihrer Zusammenhänge.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wo liegt mein Ablauf darin, und was hängt davor und dahinter?"
+      ],
+      [
+       "Das heißt für die Automatisierung",
+       "Zeigt, wen eine Änderung noch betrifft."
+      ]
+     ],
+     "nr_v01": "X3.1"
+    },
+    {
+     "nr": "X3.2",
+     "titel": "Ist-Prozess",
+     "vorn": "Der Ablauf, wie er heute tatsächlich gelebt wird.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Beschreibe ich, was wir tun, oder was wir tun sollten?"
+      ],
+      [
+       "Das heißt für die Automatisierung",
+       "Automatisiert wird nur, was wirklich geschieht; Abweichungen vom Soll offenlegen."
+      ]
+     ],
+     "nr_v01": "X3.2"
+    },
+    {
+     "nr": "X3.3",
+     "titel": "Soll-Prozess",
+     "vorn": "Der Ablauf, wie er künftig sein soll.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Was würde ich weglassen, wenn ich neu anfinge?"
+      ],
+      [
+       "Das heißt für die Automatisierung",
+       "Erst das Soll festlegen, dann automatisieren."
+      ]
+     ],
+     "nr_v01": "X3.3"
+    },
+    {
+     "nr": "X3.4",
+     "titel": "Prozessmodell",
+     "vorn": "Eine Zeichnung des Ablaufs mit Schritten, Entscheidungen und Beteiligten.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Gibt es schon ein Modell, und ist es aktuell?"
+      ],
+      [
+       "Das heißt für die Automatisierung",
+       "Ein gemeinsames Bild spart Rückfragen; eine einfache Skizze genügt für den Anfang."
+      ]
+     ],
+     "nr_v01": "X3.4"
+    },
+    {
+     "nr": "X3.5",
+     "titel": "Bearbeitungszeit",
+     "vorn": "Die Zeit, in der tatsächlich am Fall gearbeitet wird.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wie viele Minuten Arbeit stecken in einem Fall?"
+      ],
+      [
+       "Das heißt für die Automatisierung",
+       "Diese Zeit kann Automatisierung einsparen."
+      ]
+     ],
+     "nr_v01": "X3.5"
+    },
+    {
+     "nr": "X3.6",
+     "titel": "Liegezeit",
+     "vorn": "Die Zeit, in der der Fall wartet.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wo liegt der Fall am längsten, und warum?"
+      ],
+      [
+       "Das heißt für die Automatisierung",
+       "Oft der größere Teil; hier helfen Weiterleitung und Erinnerung mehr als schnelleres Tippen."
+      ]
+     ],
+     "nr_v01": "X3.6"
+    },
+    {
+     "nr": "X3.7",
+     "titel": "Durchlaufzeit",
+     "vorn": "Bearbeitungszeit und Liegezeit zusammen: vom Eingang bis zum Ergebnis.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wie lange wartet die betroffene Person?"
+      ],
+      [
+       "Das heißt für die Automatisierung",
+       "Die Zahl, die Außenstehende spüren."
+      ]
+     ],
+     "nr_v01": "X3.7"
+    },
+    {
+     "nr": "X3.8",
+     "titel": "Organisatorische Schnittstelle",
+     "vorn": "Die Stelle, an der die Zuständigkeit wechselt.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wie oft wechselt der Fall die Hand?"
+      ],
+      [
+       "Das heißt für die Automatisierung",
+       "Jeder Wechsel ist Wartezeit und Fehlerquelle; vergleiche Karte D9."
+      ]
+     ],
+     "nr_v01": "X3.8"
+    },
+    {
+     "nr": "X3.9",
+     "titel": "Medienbruch",
+     "vorn": "Der Wechsel des Mediums, etwa von Papier zu Bildschirm.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wo wird gedruckt, gescannt oder abgetippt?"
+      ],
+      [
+       "Das heißt für die Automatisierung",
+       "Medienbrüche zuerst beseitigen; vergleiche Karte F6."
+      ]
+     ],
+     "nr_v01": "X3.9"
+    },
+    {
+     "nr": "X3.10",
+     "titel": "Prozesskennzahl",
+     "vorn": "Eine Zahl, die zeigt, wie gut der Ablauf läuft.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Woran würde ich merken, dass es besser geworden ist?"
+      ],
+      [
+       "Das heißt für die Automatisierung",
+       "Vor dem Start messen, sonst lässt sich der Nutzen später nicht zeigen."
+      ]
+     ],
+     "nr_v01": "X3.10"
+    },
+    {
+     "nr": "X3.11",
+     "titel": "Standardisierung",
+     "vorn": "Gleiche Fälle werden überall gleich bearbeitet.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Arbeiten alle Teams und Standorte nach demselben Ablauf?"
+      ],
+      [
+       "Das heißt für die Automatisierung",
+       "Voraussetzung für jede Automatisierung; Unterschiede vorher klären."
+      ]
+     ],
+     "nr_v01": "X3.11"
+    },
+    {
+     "nr": "X3.12",
+     "titel": "Ständige Verbesserung",
+     "vorn": "Abläufe werden regelmäßig überprüft und angepasst.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wer schaut in einem Jahr, ob die Automatisierung noch passt?"
+      ],
+      [
+       "Das heißt für die Automatisierung",
+       "Automatisierung ist kein Abschluss; einen Termin zur Überprüfung festlegen."
+      ]
+     ],
+     "nr_v01": "X3.12"
+    }
+   ],
+   "kuerzel_v01": "X3"
+  },
+  {
+   "kuerzel": "X4",
+   "frage": "Was genau soll die Lösung können?",
+   "untertitel": "Zwölf Bausteine, um Anforderungen prüfbar aufzuschreiben.",
+   "nutzung": "Nutzt das Set nach dem Steckbrief, wenn die IT das Vorhaben annimmt.",
+   "farbname": "Magenta",
+   "farbe": "#EE0D7C",
+   "cmyk": [
+    0,
+    95,
+    15,
+    0
+   ],
+   "icon": "checkliste",
+   "erweiterung": true,
+   "karten": [
+    {
+     "nr": "X4.1",
+     "titel": "Anforderung",
+     "vorn": "Eine Aussage darüber, was eine Lösung leisten oder einhalten muss.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Kann man am Ende prüfen, ob sie erfüllt ist?"
+      ],
+      [
+       "Beispiel",
+       "„Die Lösung versendet die Bestätigung innerhalb eines Arbeitstags.“"
+      ]
+     ],
+     "nr_v01": "X4.1"
+    },
+    {
+     "nr": "X4.2",
+     "titel": "Funktionale Anforderung",
+     "vorn": "Sie beschreibt, was die Lösung tut.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Welche Schritte soll das Programm übernehmen?"
+      ],
+      [
+       "Beispiel",
+       "„Das Programm prüft die IBAN auf formale Gültigkeit.“"
+      ]
+     ],
+     "nr_v01": "X4.2"
+    },
+    {
+     "nr": "X4.3",
+     "titel": "Qualitätsanforderung",
+     "vorn": "Sie beschreibt, wie gut die Lösung es tut: schnell, sicher, verfügbar, nachvollziehbar.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wie schnell, wie zuverlässig, zu welchen Zeiten?"
+      ],
+      [
+       "Beispiel",
+       "„Der Lauf ist bis 7 Uhr abgeschlossen.“"
+      ]
+     ],
+     "nr_v01": "X4.3"
+    },
+    {
+     "nr": "X4.4",
+     "titel": "Rahmenbedingung",
+     "vorn": "Eine Vorgabe, die nicht verhandelbar ist.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Welche Vorschriften, Programme oder Termine stehen fest?"
+      ],
+      [
+       "Beispiel",
+       "„Das Fachverfahren darf nicht verändert werden.“"
+      ]
+     ],
+     "nr_v01": "X4.4"
+    },
+    {
+     "nr": "X4.5",
+     "titel": "Anwendergeschichte",
+     "vorn": "Eine Anforderung aus Sicht einer Rolle: Als … möchte ich …, damit …",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wer hat was davon?"
+      ],
+      [
+       "Beispiel",
+       "„Als Sachbearbeiterin möchte ich Abweichungen als Liste erhalten, damit ich nur diese prüfe.“"
+      ]
+     ],
+     "nr_v01": "X4.5"
+    },
+    {
+     "nr": "X4.6",
+     "titel": "Abnahmekriterium",
+     "vorn": "Die Bedingung, unter der eine Anforderung als erfüllt gilt.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Woran erkenne ich, dass es stimmt?"
+      ],
+      [
+       "Beispiel",
+       "„Bei 50 Testfällen stimmt das Ergebnis mit der Handbearbeitung überein.“"
+      ]
+     ],
+     "nr_v01": "X4.6"
+    },
+    {
+     "nr": "X4.7",
+     "titel": "Geschäftsregel",
+     "vorn": "Eine fachliche Regel, die unabhängig von der Technik gilt.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Welche Regel steht in Gesetz, Tarif oder Dienstanweisung?"
+      ],
+      [
+       "Beispiel",
+       "„Die Zulage wird ab dem Monat der Meldung gezahlt.“"
+      ]
+     ],
+     "nr_v01": "X4.7"
+    },
+    {
+     "nr": "X4.8",
+     "titel": "Ausnahmefall",
+     "vorn": "Ein Fall, den die Lösung erkennen und gesondert behandeln muss.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Was soll geschehen, wenn etwas fehlt oder nicht passt?"
+      ],
+      [
+       "Beispiel",
+       "„Bei fehlender Personalnummer geht der Fall an das Teampostfach.“"
+      ]
+     ],
+     "nr_v01": "X4.8"
+    },
+    {
+     "nr": "X4.9",
+     "titel": "Testfall",
+     "vorn": "Ein konkreter Fall mit bekanntem Ergebnis, an dem die Lösung geprüft wird.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Welche echten Fälle decken Standard und Sonderfälle ab?"
+      ],
+      [
+       "Beispiel",
+       "Zehn Standardfälle und je ein Fall pro Ausnahme, anonymisiert."
+      ]
+     ],
+     "nr_v01": "X4.9"
+    },
+    {
+     "nr": "X4.10",
+     "titel": "Priorität",
+     "vorn": "Nicht alles ist gleich wichtig.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Was muss sein, was sollte sein, was wäre schön?"
+      ],
+      [
+       "Beispiel",
+       "Muss: Standardfall. Sollte: Erinnerung. Schön: Monatsbericht."
+      ]
+     ],
+     "nr_v01": "X4.10"
+    },
+    {
+     "nr": "X4.11",
+     "titel": "Abgrenzung",
+     "vorn": "Was ausdrücklich nicht zum Vorhaben gehört.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wo hört das Vorhaben auf?"
+      ],
+      [
+       "Beispiel",
+       "„Auslandsfälle bleiben in der Handbearbeitung.“"
+      ]
+     ],
+     "nr_v01": "X4.11"
+    },
+    {
+     "nr": "X4.12",
+     "titel": "Abnahme",
+     "vorn": "Die Fachseite bestätigt, dass die Lösung die Anforderungen erfüllt.",
+     "hinten": [
+      [
+       "Leitfrage",
+       "Wer nimmt ab, und auf welcher Grundlage?"
+      ],
+      [
+       "Beispiel",
+       "Prozessverantwortung zeichnet nach bestandenem Test."
+      ]
+     ],
+     "nr_v01": "X4.12"
+    }
+   ],
+   "kuerzel_v01": "X4"
+  }
+ ],
+ "version": "V02",
+ "gestaltung": {
+  "breite": 105,
+  "hoehe": 74,
+  "beschnitt": 3,
+  "sicherheit": 5,
+  "rueckseite": "weiss",
+  "vorderseite": "farbe",
+  "kartenliste": "kurz",
+  "nummern": false,
+  "blanko": 0
+ }
+}
