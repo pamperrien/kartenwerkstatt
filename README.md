@@ -1,10 +1,11 @@
 # Kartenwerkstatt 1.2
 
-**Installieren** (Ubuntu/Debian): im Terminal in diesem Ordner
+**Installieren** (Ubuntu/Debian): im Terminal im Ordner der Installationsdatei
 
     sudo apt install ./kartenwerkstatt_1.2.0_all.deb
 
-Danach „Kartenwerkstatt“ im Anwendungsmenü starten. Es öffnet sich die Startseite mit deinen Entwürfen. Eine vorhandene Datei wie `Kartenset_V02.json` holst du mit „Datei importieren“ als Kopie herein.
+Danach „Kartenwerkstatt“ starten. Es öffnet sich die Startseite mit deinen Entwürfen.
+
 Entfernen: `sudo apt remove kartenwerkstatt`
 
 - **Texte übernehmen** lädt eine neue Textfassung und behält Farben, Icons und Gestaltung.
