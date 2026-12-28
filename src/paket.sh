@@ -1,6 +1,6 @@
 #!/bin/bash
 # Baut kartenwerkstatt_<version>_all.deb
-set -e; V=${1:-1.2.0}; P=$(mktemp -d); chmod 755 $P; S=$P/usr/share
+set -e; V=${1:-1.3.0}; P=$(mktemp -d); chmod 755 $P; S=$P/usr/share
 mkdir -p $P/DEBIAN $P/usr/bin $S/kartenwerkstatt/ui $S/applications $S/icons/hicolor/scalable/apps $S/doc/kartenwerkstatt
 install -m755 src/kartenwerkstatt.py $P/usr/bin/kartenwerkstatt
 cp ui/index.html ui/app.css ui/app.js ui/daten.js ui/Plex-*.ttf $S/kartenwerkstatt/ui/

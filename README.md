@@ -1,13 +1,14 @@
-# Kartenwerkstatt 1.2
+# Kartenwerkstatt 1.3
 
 **Installieren** (Ubuntu/Debian): im Terminal im Ordner der Installationsdatei
 
-    sudo apt install ./kartenwerkstatt_1.2.0_all.deb
+    sudo apt install ./kartenwerkstatt_1.3.0_all.deb
 
 Danach „Kartenwerkstatt“ starten. Es öffnet sich die Startseite mit deinen Entwürfen.
 
 Entfernen: `sudo apt remove kartenwerkstatt`
 
+- **Kartenliste:** Der Pfeil klappt eine Kategorie ein oder aus. Kategorien und Karten sortierst du durch Ziehen um. Buchstaben, Nummern und Verweise in den Texten passen sich dabei an.
 - **Texte übernehmen** lädt eine neue Textfassung und behält Farben, Icons und Gestaltung.
 - **Kartennummern** dienen im Programm zum Sortieren und werden nicht gedruckt (einschaltbar unter „Kartenset“). Verweise wie „Karte F3“ erscheinen im Druck als Kartentitel.
 - **Prüfen** meldet zu lange Texte, doppelte Nummern, fehlende Zeichen und Verweise auf Karten, die es nicht gibt.

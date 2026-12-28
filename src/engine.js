@@ -142,6 +142,15 @@ export function ohneNummern(deck,t){ if(!/[A-Z]\d|Kategorie |set X/i.test(t)) re
   t=t.replace(new RegExp(`\\b(${N})\\b( ?)`,'g'),(m,a,sp,i)=>{ const ti=nr.get(a); if(!ti) return m; return t.slice(i+m.length).startsWith(ti)?'':'„'+ti+'“'+(doppelt(ti)?' ('+wo(a)+')':'')+sp; });
   return t.replace(/\b(Kategorie|\w*[Ss]et) ([A-Z]\d?)(?![\w.])/g,(m,a,b)=>kat.has(b)?a+' „'+kat.get(b)+'“':m); }
 
+// Buchstaben (nur wenn verlangt) und Kartennummern nach der Reihenfolge vergeben und Verweise in den Texten mitziehen.
+// Grunddeck A, B, C … (ohne X), Erweiterungen X1, X2 … Liefert Verweise auf Karten, die es schon vorher nicht gab.
+export function ordne(deck,{buchstaben=true,nur=null}={}){ const nr=new Map(), kz=new Map(), frei=[...'ABCDEFGHIJKLMNOPQRSTUVWYZ']; let g=0,x=0;
+  for(const k of deck.kategorien){ const alt=k.kuerzel; if(buchstaben) k.kuerzel=k.erweiterung?'X'+(++x):frei[g++]||alt; if(!kz.has(alt)) kz.set(alt,k.kuerzel); }
+  for(const k of deck.kategorien) if(!nur||nur===k) k.karten.forEach((c,i)=>{ const alt=c.nr; c.nr=k.kuerzel+(/\d$/.test(k.kuerzel)?'.':'')+(i+1); if(alt&&!nr.has(alt)) nr.set(alt,c.nr); }); else for(const c of k.karten) if(c.nr&&!nr.has(c.nr)) nr.set(c.nr,c.nr);
+  const tot=new Set(), neu=t=>typeof t!=='string'?t:t.replace(/\b(Kategorien?|\w*[Ss]ets?) ((?:X\d{1,2}|[A-Z])(?:(?:, | und | oder | bis )(?:X\d{1,2}|[A-Z]))*)(?![\w.]*\w)|(?<!DIN )\b(X\d{1,2}\.\d{1,2}|[A-WYZ]\d{1,2})\b/g,(m,wort,liste,n)=>{ if(wort) return wort+' '+liste.replace(/X\d{1,2}|\b[A-Z]\b/g,b=>kz.get(b)??b); if(nr.has(n)) return nr.get(n); if(kz.has(n.includes('.')?n.split('.')[0]:n[0])) tot.add(n); return m; });
+  for(const k of deck.kategorien){ for(const f of ['frage','untertitel','nutzung']) if(f in k) k[f]=neu(k[f]); for(const c of k.karten){ for(const f of ['titel','vorn','technik']) if(f in c) c[f]=neu(c[f]); c.hinten=c.hinten.map(b=>b.map(neu)); } }
+  return [...tot]; }
+
 export const BLANKO_KAT={kuerzel:'',frage:'Eigene Karte',farbe:'#5B5759',cmyk:[0,0,0,75],icon:'pencil'};
 // Alle Karten in Druckreihenfolge
 export function folge(deck,nur){ const out=[]; const g={...DEFAULTS,...(deck.gestaltung||{})};
